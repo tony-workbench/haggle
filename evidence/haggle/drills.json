@@ -1,0 +1,48 @@
+{
+ "batch": "drills",
+ "dataset_version": "haggle-drill-1",
+ "denominator": 1,
+ "drill": {
+  "cap_minor": 3000,
+  "charged": 1,
+  "drill": "concurrent_approval",
+  "label": "Sandbox, no real money",
+  "ledger_total_within_cap": true,
+  "passed": true,
+  "quotes_minor": [
+   1800,
+   1600
+  ],
+  "refused": 1,
+  "refused_by_cumulative_cap": 1,
+  "submitted_concurrently": 2
+ },
+ "failures": [],
+ "generated_by": "eval/haggle/run.py",
+ "measured": {
+  "cap_minor": 3000,
+  "charged": 1,
+  "ledger_total_within_cap": true,
+  "refused": 1
+ },
+ "met": {
+  "concurrent_approval": true
+ },
+ "notes": "Two approved quotes ($18.00 and $16.00) for one purchase order capped at $30.00, submitted at the same moment from two threads. Which quote wins depends on thread scheduling, so only counts and the cap invariant are published.",
+ "per_class": {
+  "concurrent_approval": {
+   "correct": 1,
+   "n": 1,
+   "rate": 1.0
+  }
+ },
+ "product": "haggle",
+ "rule_version": "haggle-rules-2026.12.3",
+ "rules_hash": "sha256:6c685ebec3da882a67e240ca4c4e650fedf0cf764114810e237130a5d3238d3d",
+ "sample_source": "synthetic, fictional, decisionkit/haggle/drills.py",
+ "simulated_model": false,
+ "targets": {
+  "concurrent_approval": "two quotes compete for one budget; only requests within the cumulative cap go on (plan p.12)"
+ },
+ "undecidable": 0
+}

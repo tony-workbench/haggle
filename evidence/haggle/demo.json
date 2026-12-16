@@ -1,0 +1,43 @@
+{
+ "batch": "demo",
+ "dataset_version": "haggle-samples-1",
+ "demo": {
+  "summary": "Blocked. Total $33.00, over by $3.00. You can counter at $30.00 including all fees. Only you can change the budget, by confirming it again."
+ },
+ "denominator": 1,
+ "failures": [],
+ "generated_by": "eval/haggle/run.py",
+ "measured": {
+  "budget_change_without_confirmation_accepted": false,
+  "budget_minor": 3000,
+  "counter_text": "$30.00 including all fees",
+  "line_minor": {
+   "List price": 2400,
+   "Required service fee": 600,
+   "Shipping": 300
+  },
+  "over_by_minor": 300,
+  "status": "blocked",
+  "total_minor": 3300
+ },
+ "met": {
+  "demo_33": true
+ },
+ "notes": "The plan's quote simulation run through the gateway with the fictional sample in decisionkit/haggle/samples.py. The web page, CLI demo, skill demo and README show these values.",
+ "per_class": {
+  "demo_33": {
+   "correct": 1,
+   "n": 1,
+   "rate": 1.0
+  }
+ },
+ "product": "haggle",
+ "rule_version": "haggle-rules-2026.12.3",
+ "rules_hash": "sha256:6c685ebec3da882a67e240ca4c4e650fedf0cf764114810e237130a5d3238d3d",
+ "sample_source": "fictional sample, decisionkit/haggle/samples.py",
+ "simulated_model": true,
+ "targets": {
+  "demo_33": "cap $30.00; list $24.00 + required fee $6.00 + shipping $3.00 -> blocked, total $33.00, over by $3.00, counter $30 including all fees (plan p.3)"
+ },
+ "undecidable": 0
+}

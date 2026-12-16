@@ -1,0 +1,503 @@
+{
+ "made_by": "tests/mac_dry_run.py",
+ "checked": "the working tree, committed as one throwaway commit in a fresh clone (its hash is not the pushed one)",
+ "python_full_run": "Python 3.9.25",
+ "python_newest": "Python 3.13.18",
+ "stubbed": "(only the Mac can check these): Chrome's real layout and drawing on the real pages: real widths and line wrapping (\"wider than the window\", \"cut-off text\", \"text under 12 px\" measured, the round-2 layout rules (text or labels drawn over other text or boxes, values cut off in inputs, squeezed columns, split dates, tables out of their panel, result picture edges) on the real pages, broken pictures drawn as broken; here a missing picture shows as a failed request, the screenshot is a stand-in picture, and the result picture's slice is placed by the stand-in layout, not a real one), Chrome's real window inset and screenshot size (screens.py measures both on the Mac), whether Chrome keeps localStorage between runs (the pages do not need it), macOS bash 3.2 itself (the scripts are scanned for bash 4 and GNU-only features instead), APFS habits other than letter case and folder identity, SQLite file names on APFS (C code is not folded), Gatekeeper prompts, macOS fonts, the Mac's real speed.",
+ "cases": [
+  {
+   "case": "full run_on_mac.sh: Python 3.9.25, APFS-like disk, Mac tools only, dead proxy, Chrome page 87 px short",
+   "ok": true,
+   "exit": 0,
+   "expected_exit": 0,
+   "seconds": 94.7,
+   "missing_text": [],
+   "unexpected_text": [],
+   "tail": [
+    "PASS page household",
+    "PASS page help",
+    "PASS page status",
+    "8 pages checked, 0 failed",
+    "PASS screens: pictures in .mac-run/screens, details in .mac-run/screens/report.json",
+    "== done: all passed"
+   ]
+  },
+  {
+   "case": "window found for a 900 px page (987 px), every PNG 1440 x 900 after cropping the window shot",
+   "ok": true,
+   "window": 987,
+   "png_sizes": [
+    [
+     1440,
+     900
+    ]
+   ],
+   "pages": 8
+  },
+  {
+   "case": "the pages really ran: every result page, status and dossier called the server, and every page check settled",
+   "ok": true,
+   "pages_that_called_the_server": [
+    "dossier",
+    "haggle",
+    "haggle-compare-three",
+    "haggle-over-budget",
+    "status"
+   ]
+  },
+  {
+   "case": "2 sample pages got a result picture: the result part was found and the picture is 1440 x 900",
+   "ok": true,
+   "result_pictures": [
+    "haggle-over-budget-result.png",
+    "haggle-compare-three-result.png"
+   ]
+  },
+  {
+   "case": "verify.sh ran all six steps on the Mac Python",
+   "ok": true
+  },
+  {
+   "case": "Python 3.13.18, Chrome with no inset and page-only screenshots",
+   "ok": true,
+   "exit": 0,
+   "expected_exit": 0,
+   "seconds": 43.8,
+   "missing_text": [],
+   "unexpected_text": [],
+   "tail": [
+    "window 1440 x 900 gives the page 1440 x 900",
+    "PASS page home",
+    "PASS page haggle-over-budget",
+    "PASS page status",
+    "3 pages checked, 0 failed"
+   ]
+  },
+  {
+   "case": "stale output removed before the run",
+   "ok": true,
+   "exit": 0,
+   "expected_exit": 0,
+   "seconds": 9.9,
+   "missing_text": [],
+   "unexpected_text": [],
+   "tail": [
+    "window 1440 x 987 gives the page 1440 x 900",
+    "PASS page home",
+    "1 pages checked, 0 failed"
+   ]
+  },
+  {
+   "case": "no picture or report from the earlier run left",
+   "ok": true
+  },
+  {
+   "case": "Chrome missing",
+   "ok": true,
+   "exit": 2,
+   "expected_exit": 2,
+   "seconds": 0.1,
+   "missing_text": [],
+   "unexpected_text": [],
+   "tail": [
+    "== Haggle Mac run 2026-12-14T12:54:58Z on Darwin 24.1.0",
+    "== 1/3 preflight",
+    "PASS python: Python 3.9.25",
+    "PASS one commit: 669ba963a30761b6f968857fb54585a66f45217c",
+    "PASS no local changes",
+    "FAIL chrome: not found at <dry-run temp>/nope (set CHROME=...)"
+   ]
+  },
+  {
+   "case": "Chrome crashes",
+   "ok": true,
+   "exit": 2,
+   "expected_exit": 2,
+   "seconds": 0.4,
+   "missing_text": [],
+   "unexpected_text": [],
+   "tail": [
+    "STOPPED: could not read what the browser drew for http://127.0.0.1:49747/ (exit 1): fake chrome: crash on purpose"
+   ]
+  },
+  {
+   "case": "Chrome returns an empty page",
+   "ok": true,
+   "exit": 2,
+   "expected_exit": 2,
+   "seconds": 2.5,
+   "missing_text": [],
+   "unexpected_text": [],
+   "tail": [
+    "STOPPED: could not read what the browser drew for http://127.0.0.1:37161/ (exit 0):"
+   ]
+  },
+  {
+   "case": "Chrome runs no script",
+   "ok": true,
+   "exit": 2,
+   "expected_exit": 2,
+   "seconds": 25.1,
+   "missing_text": [],
+   "unexpected_text": [],
+   "tail": [
+    "STOPPED: could not read what the browser drew for http://127.0.0.1:38167/ (exit 0):"
+   ]
+  },
+  {
+   "case": "Chrome writes no screenshot",
+   "ok": true,
+   "exit": 2,
+   "expected_exit": 2,
+   "seconds": 9.1,
+   "missing_text": [],
+   "unexpected_text": [],
+   "tail": [
+    "window 1440 x 987 gives the page 1440 x 900",
+    "STOPPED: screenshot failed for http://127.0.0.1:54657/ (exit 0): fake chrome: no screenshot on purpose"
+   ]
+  },
+  {
+   "case": "Chrome writes a blank screenshot",
+   "ok": true,
+   "exit": 1,
+   "expected_exit": 1,
+   "seconds": 11.3,
+   "missing_text": [],
+   "unexpected_text": [],
+   "tail": [
+    "window 1440 x 987 gives the page 1440 x 900",
+    "FAIL page home: screenshot is blank (1 colours)",
+    "1 pages checked, 1 failed"
+   ]
+  },
+  {
+   "case": "second commit and a local change are reported",
+   "ok": true,
+   "exit": 2,
+   "expected_exit": 2,
+   "seconds": 0.2,
+   "missing_text": [],
+   "unexpected_text": [],
+   "tail": [
+    "== 1/3 preflight",
+    "PASS python: Python 3.9.25",
+    "FAIL one commit: found 2 commits",
+    "FAIL local changes:",
+    " M README.md",
+    "FAIL chrome: not found at <dry-run temp>/nope (set CHROME=...)"
+   ]
+  },
+  {
+   "case": "canary: server address 'localhost' fails in Chrome (IPv6 first)",
+   "ok": true,
+   "exit": 2,
+   "expected_exit": 2,
+   "seconds": 1.1,
+   "missing_text": [],
+   "unexpected_text": [],
+   "tail": [
+    "STOPPED: could not read what the browser drew for http://localhost:55593/ (exit 1): fake chrome: net::ERR_ADDRESS_UNREACHABLE localhost (only 127.0.0.1 answers here)"
+   ]
+  },
+  {
+   "case": "canary: page faults are caught (script error, undefined, missing picture, error box, CJK, stuck loading)",
+   "ok": true,
+   "exit": 1,
+   "expected_exit": 1,
+   "seconds": 38.0,
+   "missing_text": [],
+   "unexpected_text": [],
+   "tail": [
+    "FAIL page haggle: script error: canary: script fault; browser reported: [fake:INFO:CONSOLE] \"Uncaught canary: script fault\"",
+    "FAIL page dossier: error box shown: canary error; still loading: /Loading[ .\u2026]/",
+    "FAIL page household: failed requests: /assets/canary-missing.png 404",
+    "FAIL page help: CJK characters shown",
+    "FAIL page status: broken text: undefined",
+    "5 pages checked, 5 failed"
+   ]
+  },
+  {
+   "case": "canary: the tool-specific faults from the earlier five-tool dry run are caught where the tool is here (haggle)",
+   "ok": true,
+   "exit": 1,
+   "expected_exit": 1,
+   "seconds": 12.5,
+   "missing_text": [],
+   "unexpected_text": [],
+   "tail": [
+    "window 1440 x 987 gives the page 1440 x 900",
+    "FAIL page haggle: script error: canary: script fault; browser reported: [fake:INFO:CONSOLE] \"Uncaught canary: script fault\"",
+    "1 pages checked, 1 failed"
+   ]
+  },
+  {
+   "case": "page self-check logic: cut-off text found, .sr-only text left out, 11 px text and focus part reported",
+   "ok": true,
+   "exit": 0,
+   "output": [
+    "PASS closed section: summary still counted",
+    "PASS closed section: input, squeezed text, split date and table not counted",
+    "PASS closed section: a printed program value still found",
+    "PASS open section: text over text still found",
+    "PASS transparent text not counted",
+    "PASS link parked off the page not counted",
+    "PASS scroll started by the page while loading found, scroll after a click not",
+    "PASS no script error"
+   ]
+  },
+  {
+   "case": "canary: the round-1 checker (no .sr-only exclusion) is caught",
+   "ok": true,
+   "exit": 1,
+   "output": [
+    "PASS closed section: input, squeezed text, split date and table not counted",
+    "PASS closed section: a printed program value still found",
+    "PASS open section: text over text still found",
+    "FAIL transparent text not counted",
+    "PASS link parked off the page not counted",
+    "PASS scroll started by the page while loading found, scroll after a click not",
+    "PASS no script error",
+    "report: {\"cut_text\":[\"#srh: Household details that are only read alo\",\"#cut: A long line that does not fit in its box\"],\"wider_than_window\":[\"#wide right 2000\"],\"min_text_px\":11,\"bad_text\":[\"undefined\",\"null\"],\"overlap\":[\"#t1 \\\"First line of text\\\" over #t2 \\\"Second line of text\\\"\",\"#cds \\\"Evidence (3)\\\" over #near \\\"Text beside the summary\\\"\",\"#ot1 \\\"Open first line\\\" over #ot2 \\\"Open second line\\\"\",\"#op \\\"Transparent text\\\" over #opx \\\"Text under the transparent tex\\\"\",\"#l2 \\\"Model\\\" over #b1\"],\"input_cut\":[\"#in1: Used coffee machine for the office\"],\"squeezed\":[\"#why: 6 lines for 12 words\",\"#pr: short cell on 2 lines: \\\"$29 per month\\\"\",\"table: 3 columns in 100 px, cell text wraps: \\\"$29 per month\\\"\"],\"split_tokens\":[\"#dl: 2026-12-01\"],\"outside_panel\":[\"#tb in #pn\"],\"scrolled_on_load\":[\"#t1 scrollIntoView\"],\"focus\":{\"id\":\"part\",\"shown\":true,\"top\":5000,\"height\":300,\"safe_top\":4981,\"bands\":[[3100,3125],[3200,3220],[3220,3240],[3240,3260],[3260,3280],[3280,3300],[3300,3320],[3360,3380],[3380,3400],[3700,3720]]},\"errors\":[]}"
+   ]
+  },
+  {
+   "case": "canary: an 11 px label (the round-1 fault) is caught by the text-size scan",
+   "ok": true,
+   "exit": 1,
+   "expected_exit": 1,
+   "seconds": 0.1,
+   "missing_text": [],
+   "unexpected_text": [],
+   "tail": [
+    "+ [] : text sizes under 12 px",
+    "",
+    "----------------------------------------------------------------------",
+    "Ran 2 tests in 0.019s",
+    "",
+    "FAILED (failures=1)"
+   ]
+  },
+  {
+   "case": "canary: a result part that is not on the page fails the result picture",
+   "ok": true,
+   "exit": 1,
+   "expected_exit": 1,
+   "seconds": 32.7,
+   "missing_text": [],
+   "unexpected_text": [],
+   "tail": [
+    "window 1440 x 987 gives the page 1440 x 900",
+    "FAIL page haggle-over-budget: result picture: #no-such-part not on the page",
+    "1 pages checked, 1 failed"
+   ]
+  },
+  {
+   "case": "canary: the round-2 'null' on the result page is caught",
+   "ok": true,
+   "exit": 1,
+   "expected_exit": 1,
+   "seconds": 37.9,
+   "missing_text": [],
+   "unexpected_text": [],
+   "tail": [
+    "window 1440 x 987 gives the page 1440 x 900",
+    "FAIL page haggle-over-budget: broken text: null",
+    "1 pages checked, 1 failed"
+   ]
+  },
+  {
+   "case": "canary: the round-2 'null' fault in the code is caught by the empty-part scan",
+   "ok": true,
+   "exit": 1,
+   "expected_exit": 1,
+   "seconds": 0.1,
+   "missing_text": [],
+   "unexpected_text": [],
+   "tail": [
+    "-  '\"bad\"))']",
+    "",
+    "----------------------------------------------------------------------",
+    "Ran 4 tests in 0.028s",
+    "",
+    "FAILED (failures=1)"
+   ]
+  },
+  {
+   "case": "page self-check logic: round-2 rules (null, label over a box, text over text, input too narrow, squeezed column, split date, table out of its panel, result picture edge) find their faults and leave clean layouts alone",
+   "ok": true,
+   "exit": 0,
+   "output": [
+    "PASS closed section: summary still counted",
+    "PASS closed section: input, squeezed text, split date and table not counted",
+    "PASS closed section: a printed program value still found",
+    "PASS open section: text over text still found",
+    "PASS transparent text not counted",
+    "PASS link parked off the page not counted",
+    "PASS scroll started by the page while loading found, scroll after a click not",
+    "PASS no script error"
+   ]
+  },
+  {
+   "case": "canary: a self-check without the round-2 rules is caught, rule by rule",
+   "ok": true,
+   "exit": 1,
+   "output": [
+    "PASS closed section: input, squeezed text, split date and table not counted",
+    "PASS closed section: a printed program value still found",
+    "FAIL open section: text over text still found",
+    "PASS transparent text not counted",
+    "PASS link parked off the page not counted",
+    "PASS scroll started by the page while loading found, scroll after a click not",
+    "PASS no script error",
+    "report: {\"cut_text\":[\"#cut: A long line that does not fit in its box\"],\"wider_than_window\":[\"#wide right 2000\"],\"min_text_px\":11,\"bad_text\":[\"undefined\"],\"overlap\":[],\"input_cut\":[],\"squeezed\":[\"#pr: short cell on 2 lines: \\\"$29 per month\\\"\",\"table: 3 columns in 100 px, cell text wraps: \\\"$29 per month\\\"\"],\"split_tokens\":[],\"outside_panel\":[\"#tb in #pn\"],\"scrolled_on_load\":[\"#t1 scrollIntoView\"],\"focus\":{\"id\":\"part\",\"shown\":true,\"top\":5000,\"height\":300,\"safe_top\":4988,\"bands\":[[3100,3125],[3200,3220],[3220,3240],[3240,3260],[3260,3280],[3280,3300],[3300,3320],[3360,3380],[3380,3400],[3700,3720]]},\"errors\":[]}"
+   ]
+  },
+  {
+   "case": "checker turns every layout finding into a failure and keeps result pictures off a line of text",
+   "ok": true,
+   "exit": 0,
+   "expected_exit": 0,
+   "seconds": 0.2,
+   "missing_text": [],
+   "unexpected_text": [],
+   "tail": [
+    ".........",
+    "----------------------------------------------------------------------",
+    "Ran 9 tests in 0.001s",
+    "",
+    "OK"
+   ]
+  },
+  {
+   "case": "canary: a checker that ignores the page's layout findings is caught",
+   "ok": true,
+   "exit": 1,
+   "expected_exit": 1,
+   "seconds": 0.1,
+   "missing_text": [],
+   "unexpected_text": [],
+   "tail": [
+    "AssertionError: 'over #b1' not found in 'broken text: null'",
+    "",
+    "----------------------------------------------------------------------",
+    "Ran 9 tests in 0.001s",
+    "",
+    "FAILED (failures=9)"
+   ]
+  },
+  {
+   "case": "page self-check logic: closed sections, transparent text and a link parked off the page are left out, an open section's overlap and a scroll on load are still found",
+   "ok": true,
+   "exit": 0,
+   "output": [
+    "PASS closed section: summary still counted",
+    "PASS closed section: input, squeezed text, split date and table not counted",
+    "PASS closed section: a printed program value still found",
+    "PASS open section: text over text still found",
+    "PASS transparent text not counted",
+    "PASS link parked off the page not counted",
+    "PASS scroll started by the page while loading found, scroll after a click not",
+    "PASS no script error"
+   ]
+  },
+  {
+   "case": "canary: the round-3 self-check (closed sections measured) is caught by the made-up layout",
+   "ok": true,
+   "exit": 1,
+   "output": [
+    "FAIL closed section: input, squeezed text, split date and table not counted",
+    "PASS closed section: a printed program value still found",
+    "PASS open section: text over text still found",
+    "PASS transparent text not counted",
+    "PASS link parked off the page not counted",
+    "PASS scroll started by the page while loading found, scroll after a click not",
+    "PASS no script error",
+    "report: {\"cut_text\":[\"#cut: A long line that does not fit in its box\"],\"wider_than_window\":[\"#wide right 2000\"],\"min_text_px\":11,\"bad_text\":[\"undefined\",\"null\"],\"overlap\":[\"#t1 \\\"First line of text\\\" over #t2 \\\"Second line of text\\\"\",\"#cds \\\"Evidence (3)\\\" over #near \\\"Text beside the summary\\\"\",\"#ct1 \\\"Hidden first line\\\" over #ct2 \\\"Hidden second line\\\"\",\"#ot1 \\\"Open first line\\\" over #ot2 \\\"Open second line\\\"\",\"#l2 \\\"Model\\\" over #b1\",\"#cl \\\"Lot\\\" over #cb\"],\"input_cut\":[\"#in1: Used coffee machine for the office\",\"#cin: A value much longer than its collapsed b\"],\"squeezed\":[\"#why: 6 lines for 12 words\",\"#csq: 5 lines for 10 words\",\"#pr: short cell on 2 lines: \\\"$29 per month\\\"\",\"table: 3 columns in 100 px, cell text wraps: \\\"$29 per month\\\"\"],\"split_tokens\":[\"#dl: 2026-12-01\"],\"outside_panel\":[\"#tb in #pn\",\"#ctb in #cpn\"],\"scrolled_on_load\":[\"#t1 scrollIntoView\"],\"focus\":{\"id\":\"part\",\"shown\":true,\"top\":5000,\"height\":300,\"safe_top\":4981,\"bands\":[[3100,3125],[3200,3220],[3220,3240],[3240,3260],[3260,3280],[3280,3300],[3300,3320],[3360,3380],[3380,3400],[3700,3720]]},\"errors\":[]}"
+   ]
+  },
+  {
+   "case": "canary: the round-3 false overlaps come back on this tool's page when closed sections are measured",
+   "ok": true,
+   "exit": 1,
+   "expected_exit": 1,
+   "seconds": 43.5,
+   "missing_text": [],
+   "unexpected_text": [],
+   "tail": [
+    "window 1440 x 987 gives the page 1440 x 900",
+    "FAIL page haggle-over-budget: text drawn over other text or a box: summary \"Correct a value Haggle read\" over label \"Which value\"; summary \"Correct a value Haggle read\" over label \"Correct value\"; summary \"Correct a value Haggle read\" over button \"Recompute with my correction\"; summary \"Correct a value Haggle read\" over p.small \"To change the budget, edit it \"; in the tall window: text drawn over other text or a box: summary \"Correct a value Haggle read\" over label \"Which value\"; summary \"Correct a value Haggle read\" over label \"Correct value\"; summary \"Correct a value Haggle read\" over button \"Recompute with my correction\"; summary \"Correct a value Haggle read\" over p.small \"To change the budget, edit it \"",
+    "1 pages checked, 1 failed"
+   ]
+  },
+  {
+   "case": "canary: a page that scrolls by itself on load (the round-3 2 px strip) is caught",
+   "ok": true,
+   "exit": 1,
+   "expected_exit": 1,
+   "seconds": 12.8,
+   "missing_text": [],
+   "unexpected_text": [],
+   "tail": [
+    "window 1440 x 987 gives the page 1440 x 900",
+    "FAIL page haggle: page scrolled by itself while loading: #main scrollIntoView",
+    "1 pages checked, 1 failed"
+   ]
+  },
+  {
+   "case": "canary: the round-5 price table wrap ('$29 per / month') comes back on the help page without the no-wrap rule",
+   "ok": true,
+   "exit": 1,
+   "expected_exit": 1,
+   "seconds": 11.8,
+   "missing_text": [],
+   "unexpected_text": [],
+   "tail": [
+    "window 1440 x 987 gives the page 1440 x 900",
+    "FAIL page help: text squeezed to a word or two per line: td: short cell on 2 lines: \"$29 per month\"; td: short cell on 2 lines: \"Purchasing and support teams\"; td: short cell on 2 lines: \"Priced per pilot\"",
+    "1 pages checked, 1 failed"
+   ]
+  },
+  {
+   "case": "canary: the round-5 self-check (short cells on two lines not counted) is caught by the made-up layout",
+   "ok": true,
+   "exit": 1,
+   "output": [
+    "PASS closed section: input, squeezed text, split date and table not counted",
+    "PASS closed section: a printed program value still found",
+    "PASS open section: text over text still found",
+    "PASS transparent text not counted",
+    "PASS link parked off the page not counted",
+    "PASS scroll started by the page while loading found, scroll after a click not",
+    "PASS no script error",
+    "report: {\"cut_text\":[\"#cut: A long line that does not fit in its box\"],\"wider_than_window\":[\"#wide right 2000\"],\"min_text_px\":11,\"bad_text\":[\"undefined\",\"null\"],\"overlap\":[\"#t1 \\\"First line of text\\\" over #t2 \\\"Second line of text\\\"\",\"#cds \\\"Evidence (3)\\\" over #near \\\"Text beside the summary\\\"\",\"#ot1 \\\"Open first line\\\" over #ot2 \\\"Open second line\\\"\",\"#l2 \\\"Model\\\" over #b1\"],\"input_cut\":[\"#in1: Used coffee machine for the office\"],\"squeezed\":[\"#why: 6 lines for 12 words\",\"table: 3 columns in 100 px, cell text wraps: \\\"$29 per month\\\"\"],\"split_tokens\":[\"#dl: 2026-12-01\"],\"outside_panel\":[\"#tb in #pn\"],\"scrolled_on_load\":[\"#t1 scrollIntoView\"],\"focus\":{\"id\":\"part\",\"shown\":true,\"top\":5000,\"height\":300,\"safe_top\":4981,\"bands\":[[3100,3125],[3200,3220],[3220,3240],[3240,3260],[3260,3280],[3280,3300],[3300,3320],[3360,3380],[3380,3400],[3700,3720]]},\"errors\":[]}"
+   ]
+  },
+  {
+   "case": "canary: the round-6 Haggle price table (three columns in a third of the page) comes back",
+   "ok": true,
+   "exit": 1,
+   "expected_exit": 1,
+   "seconds": 39.4,
+   "missing_text": [],
+   "unexpected_text": [],
+   "tail": [
+    "window 1440 x 987 gives the page 1440 x 900",
+    "FAIL page haggle-over-budget: text squeezed to a word or two per line: td: short cell on 2 lines: \"Required service fee\"; table.lines: 3 columns in 343 px, cell text wraps: \"Required service fee\"; in the tall window: text squeezed to a word or two per line: td: short cell on 2 lines: \"Required service fee\"; table.lines: 3 columns in 343 px, cell text wraps: \"Required service fee\"",
+    "1 pages checked, 1 failed"
+   ]
+  },
+  {
+   "case": "no two committed paths differ only in letter case",
+   "ok": true,
+   "clashes": [],
+   "files": 122
+  },
+  {
+   "case": "shell scripts use no bash 4 or GNU-only feature (macOS has bash 3.2 and BSD tools)",
+   "ok": true,
+   "found": []
+  }
+ ],
+ "ok": true
+}

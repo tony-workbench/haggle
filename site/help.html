@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Help, refunds and cancel · Haggle</title>
+<link rel="stylesheet" href="/assets/app.css">
+</head>
+<body>
+<main id="main">
+  <h1>Help, refunds and cancel</h1>
+
+  <section aria-labelledby="what-h">
+    <h2 id="what-h">What Haggle does</h2>
+    <ul>
+      <li><a href="/haggle/">Haggle</a>: checks a quote's all-in price against your budget and terms; it can counter-offer, but a purchase always needs your approval.</li>
+    </ul>
+    <h3 id="other-tools">Other tools</h3>
+    <p>These four tools are separate programs, each in its own repository. A result you link from Haggle reaches one of them
+      as a hand-off file: download it on <a href="/dossier/">Your purchases and links</a>, open it there in the other tool and say yes again.</p>
+    <ul>
+      <li><a href="https://github.com/tony-workbench/fine-print">Fine Print</a>: finds renewal, cancellation, fee, price, data and dispute clauses and shows the page and the exact words.</li>
+      <li><a href="https://github.com/tony-workbench/store-policy-book">Store Policy Book</a>: return policies by store, version, date, channel and seller, each field with the original text.</li>
+      <li><a href="https://github.com/tony-workbench/return-by">Return By</a>: the last day to request, ship or deliver a return, per item, with a reminder and refund follow-up.</li>
+      <li><a href="https://github.com/tony-workbench/recall-check">Recall Check</a>: compares a label's brand, model, lot and date with recall notices and says what is still missing.</li>
+    </ul>
+    <p>It gives no legal, medical or safety advice, submits no return or claim for you, and never calls a product safe.
+      When something is not stated in the evidence it says so instead of guessing.</p>
+  </section>
+
+  <section aria-labelledby="price-h">
+    <h2 id="price-h">Prices</h2>
+    <p class="notice info">This build takes no payment and holds no card. The prices below are the planned trial prices.</p>
+    <table class="prices">
+      <thead><tr><th scope="col">Plan</th><th scope="col">Price (USD)</th><th scope="col">What it covers</th></tr></thead>
+      <tbody>
+        <tr><td>Free</td><td>$0</td><td>The samples and occasional checks</td></tr>
+        <tr><td>Family</td><td>$4.99 per month</td><td><a href="/household/">Household sharing</a>: chosen results, reminders and to-dos shared by role (owner, member, viewer). Payment not taken in this build: starting a household is free here and the charge is simulated</td></tr>
+        <tr><td>Developer pilot</td><td>$29 per month</td><td>1,000 successful queries; failures and retries of the same request are not counted</td></tr>
+        <tr><td>Purchasing and support teams</td><td>Priced per pilot</td><td>Haggle and Store Policy Book for teams</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section aria-labelledby="names-h">
+    <h2 id="names-h">Names, market and optional connections</h2>
+    <p>The name Haggle is a working name. Its availability as
+      trademarks, domains or store listings was not checked. The intended market is the United States; prices are in US dollars.</p>
+    <p>Optional connections (Agent Memory, Photo Check, Bill Split, Agent Test Pack, and references to Source and Scam Check and
+      Subscription Finder) are off until you switch one on, and each run asks for your consent again. In this build they are simulated
+      locally and send nothing anywhere.</p>
+    <p>An agent manifest and chat adapter in the style of an agent network are included for testing. They are not registered with any
+      network; registration needs an account.</p>
+  </section>
+
+  <section aria-labelledby="refund-h">
+    <h2 id="refund-h">Refunds and cancel</h2>
+    <p>Because this build charges nothing, there is nothing to refund. When paid plans exist, a plan can be cancelled at any time from
+      this page, and a refund request goes through the support form below with the result it concerns.</p>
+    <p>A purchase that Haggle submits in the sandbox moves no real money.</p>
+  </section>
+
+  <section aria-labelledby="delete-h">
+    <h2 id="delete-h">Leave and delete everything</h2>
+    <p>Deleting removes your uploaded originals, everything read from them, reminders, links between products and the search index.
+      Restoring an old backup does not bring them back.</p>
+    <form id="del" class="panel">
+      <label for="confirm">Type <strong>delete everything</strong> to confirm</label>
+      <input id="confirm" name="confirm" autocomplete="off">
+      <div class="row" style="margin-top:10px"><button type="submit" class="danger">Delete my workspace</button></div>
+      <div id="del-out" aria-live="polite"></div>
+    </form>
+  </section>
+
+  <section aria-labelledby="support-h">
+    <h2 id="support-h">Ask for help</h2>
+    <form id="support" class="panel">
+      <label for="topic">Topic</label>
+      <select id="topic" name="topic">
+        <option value="wrong_result">A result looks wrong</option>
+        <option value="refund">Refund</option>
+        <option value="cancel">Cancel a plan</option>
+        <option value="delete_my_data">Delete my data</option>
+        <option value="other">Something else</option>
+      </select>
+      <label for="message">What happened</label>
+      <textarea id="message" name="message" required placeholder="Say which result, what you expected and what you saw. Leave out passwords and card numbers."></textarea>
+      <div class="row" style="margin-top:10px"><button type="submit">Send</button></div>
+      <div id="support-out" aria-live="polite"></div>
+    </form>
+  </section>
+
+  <section aria-labelledby="ops-h">
+    <h2 id="ops-h">When something goes wrong on our side</h2>
+    <p>Any single rule or data source can be switched off on its own, a store policy version can be withdrawn and the earlier
+      version applies again, and people who relied on it get a to-do. A capability that reads another account's data, submits an
+      unapproved transaction, calls a product safe, forges a quote or shows an unknown rule as a firm deadline is paused until the
+      impact is reviewed, fixed and retested. See <a href="/status.html">service status</a>.</p>
+  </section>
+</main>
+<script src="/assets/app.js"></script>
+<script>
+(function () {
+  const { el, api, header, footer, showError } = DK;
+  header("");
+  footer();
+  document.getElementById("del").addEventListener("submit", async (ev) => {
+    ev.preventDefault();
+    const box = document.getElementById("del-out");
+    try {
+      await api("POST", "/me/delete", { confirm: document.getElementById("confirm").value.trim() });
+      localStorage.clear();
+      box.replaceChildren(el("div", { class: "notice ok" }, "Your workspace was deleted."));
+    } catch (e) { showError(box, e); }
+  });
+  document.getElementById("support").addEventListener("submit", async (ev) => {
+    ev.preventDefault();
+    const box = document.getElementById("support-out");
+    try {
+      const out = await api("POST", "/support", { topic: document.getElementById("topic").value, message: document.getElementById("message").value });
+      box.replaceChildren(el("div", { class: "notice ok" }, "Received, reference " + out.reference + ". " + out.note));
+    } catch (e) { showError(box, e); }
+  });
+})();
+</script>
+</body>
+</html>

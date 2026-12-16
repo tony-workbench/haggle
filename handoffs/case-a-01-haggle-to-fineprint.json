@@ -1,0 +1,14 @@
+{
+  "accepted_by_user": true,
+  "fields": {
+    "contract_ref": "service-terms:Q-1001",
+    "item_title": "Brewlane CM-4410 coffee machine with 2-year service plan",
+    "quote_version": 2,
+    "seller_id": "seller-brightwater"
+  },
+  "fields_digest": "sha256:4e1e503e366b6775f1333b7c3c5e172e126ec26d0cb5f6149d5603c9f8220ef8",
+  "format": "decisionkit-handoff/1",
+  "from_product": "haggle",
+  "purchase_title": "Brewlane CM-4410 coffee machine with 2-year service plan",
+  "to_product": "fineprint"
+}

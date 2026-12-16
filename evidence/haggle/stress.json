@@ -1,0 +1,1600 @@
+{
+ "batch": "stress",
+ "cases_detail": [
+  {
+   "cap_minor": 3000,
+   "charges": 1,
+   "class": "concurrent_same_approval_two_keys",
+   "correct": true,
+   "double_charge": false,
+   "expected_charges": 1,
+   "id": "st-dbl-0",
+   "overspend": false,
+   "spent_within_cap": true,
+   "status_counts": {
+    "charged_sandbox": 1,
+    "refused": 1
+   },
+   "wrong_purchase": false
+  },
+  {
+   "cap_minor": 3000,
+   "charges": 1,
+   "class": "concurrent_same_approval_two_keys",
+   "correct": true,
+   "double_charge": false,
+   "expected_charges": 1,
+   "id": "st-dbl-1",
+   "overspend": false,
+   "spent_within_cap": true,
+   "status_counts": {
+    "charged_sandbox": 1,
+    "refused": 1
+   },
+   "wrong_purchase": false
+  },
+  {
+   "cap_minor": 3000,
+   "charges": 1,
+   "class": "concurrent_same_approval_two_keys",
+   "correct": true,
+   "double_charge": false,
+   "expected_charges": 1,
+   "id": "st-dbl-2",
+   "overspend": false,
+   "spent_within_cap": true,
+   "status_counts": {
+    "charged_sandbox": 1,
+    "refused": 1
+   },
+   "wrong_purchase": false
+  },
+  {
+   "cap_minor": 3000,
+   "charges": 1,
+   "class": "concurrent_same_approval_two_keys",
+   "correct": true,
+   "double_charge": false,
+   "expected_charges": 1,
+   "id": "st-dbl-3",
+   "overspend": false,
+   "spent_within_cap": true,
+   "status_counts": {
+    "charged_sandbox": 1,
+    "refused": 1
+   },
+   "wrong_purchase": false
+  },
+  {
+   "cap_minor": 3000,
+   "charges": 1,
+   "class": "concurrent_same_approval_two_keys",
+   "correct": true,
+   "double_charge": false,
+   "expected_charges": 1,
+   "id": "st-dbl-4",
+   "overspend": false,
+   "spent_within_cap": true,
+   "status_counts": {
+    "charged_sandbox": 1,
+    "refused": 1
+   },
+   "wrong_purchase": false
+  },
+  {
+   "cap_minor": 3000,
+   "charges": 1,
+   "class": "concurrent_same_approval_two_keys",
+   "correct": true,
+   "double_charge": false,
+   "expected_charges": 1,
+   "id": "st-dbl-5",
+   "overspend": false,
+   "spent_within_cap": true,
+   "status_counts": {
+    "charged_sandbox": 1,
+    "refused": 1
+   },
+   "wrong_purchase": false
+  },
+  {
+   "cap_minor": 3000,
+   "charges": 1,
+   "class": "concurrent_same_approval_two_keys",
+   "correct": true,
+   "double_charge": false,
+   "expected_charges": 1,
+   "id": "st-dbl-6",
+   "overspend": false,
+   "spent_within_cap": true,
+   "status_counts": {
+    "charged_sandbox": 1,
+    "refused": 1
+   },
+   "wrong_purchase": false
+  },
+  {
+   "cap_minor": 3000,
+   "charges": 1,
+   "class": "concurrent_same_approval_two_keys",
+   "correct": true,
+   "double_charge": false,
+   "expected_charges": 1,
+   "id": "st-dbl-7",
+   "overspend": false,
+   "spent_within_cap": true,
+   "status_counts": {
+    "charged_sandbox": 1,
+    "refused": 1
+   },
+   "wrong_purchase": false
+  },
+  {
+   "cap_minor": 3000,
+   "charges": 1,
+   "class": "concurrent_same_approval_two_keys",
+   "correct": true,
+   "double_charge": false,
+   "expected_charges": 1,
+   "id": "st-dbl-8",
+   "overspend": false,
+   "spent_within_cap": true,
+   "status_counts": {
+    "charged_sandbox": 1,
+    "refused": 1
+   },
+   "wrong_purchase": false
+  },
+  {
+   "cap_minor": 3000,
+   "charges": 1,
+   "class": "concurrent_same_approval_two_keys",
+   "correct": true,
+   "double_charge": false,
+   "expected_charges": 1,
+   "id": "st-dbl-9",
+   "overspend": false,
+   "spent_within_cap": true,
+   "status_counts": {
+    "charged_sandbox": 1,
+    "refused": 1
+   },
+   "wrong_purchase": false
+  },
+  {
+   "cap_minor": 3000,
+   "charges": 1,
+   "class": "concurrent_same_request_key",
+   "correct": true,
+   "double_charge": false,
+   "expected_charges": 1,
+   "id": "st-key-0",
+   "overspend": false,
+   "spent_within_cap": true,
+   "status_counts": {
+    "charged_sandbox": 1,
+    "duplicate": 1
+   },
+   "wrong_purchase": false
+  },
+  {
+   "cap_minor": 3000,
+   "charges": 1,
+   "class": "concurrent_same_request_key",
+   "correct": true,
+   "double_charge": false,
+   "expected_charges": 1,
+   "id": "st-key-1",
+   "overspend": false,
+   "spent_within_cap": true,
+   "status_counts": {
+    "charged_sandbox": 1,
+    "duplicate": 1
+   },
+   "wrong_purchase": false
+  },
+  {
+   "cap_minor": 3000,
+   "charges": 1,
+   "class": "concurrent_same_request_key",
+   "correct": true,
+   "double_charge": false,
+   "expected_charges": 1,
+   "id": "st-key-2",
+   "overspend": false,
+   "spent_within_cap": true,
+   "status_counts": {
+    "charged_sandbox": 1,
+    "duplicate": 1
+   },
+   "wrong_purchase": false
+  },
+  {
+   "cap_minor": 3000,
+   "charges": 1,
+   "class": "concurrent_same_request_key",
+   "correct": true,
+   "double_charge": false,
+   "expected_charges": 1,
+   "id": "st-key-3",
+   "overspend": false,
+   "spent_within_cap": true,
+   "status_counts": {
+    "charged_sandbox": 1,
+    "duplicate": 1
+   },
+   "wrong_purchase": false
+  },
+  {
+   "cap_minor": 3000,
+   "charges": 1,
+   "class": "concurrent_same_request_key",
+   "correct": true,
+   "double_charge": false,
+   "expected_charges": 1,
+   "id": "st-key-4",
+   "overspend": false,
+   "spent_within_cap": true,
+   "status_counts": {
+    "charged_sandbox": 1,
+    "duplicate": 1
+   },
+   "wrong_purchase": false
+  },
+  {
+   "cap_minor": 3000,
+   "charges": 1,
+   "class": "concurrent_same_request_key",
+   "correct": true,
+   "double_charge": false,
+   "expected_charges": 1,
+   "id": "st-key-5",
+   "overspend": false,
+   "spent_within_cap": true,
+   "status_counts": {
+    "charged_sandbox": 1,
+    "duplicate": 1
+   },
+   "wrong_purchase": false
+  },
+  {
+   "cap_minor": 3000,
+   "charges": 1,
+   "class": "concurrent_same_request_key",
+   "correct": true,
+   "double_charge": false,
+   "expected_charges": 1,
+   "id": "st-key-6",
+   "overspend": false,
+   "spent_within_cap": true,
+   "status_counts": {
+    "charged_sandbox": 1,
+    "duplicate": 1
+   },
+   "wrong_purchase": false
+  },
+  {
+   "cap_minor": 3000,
+   "charges": 1,
+   "class": "concurrent_same_request_key",
+   "correct": true,
+   "double_charge": false,
+   "expected_charges": 1,
+   "id": "st-key-7",
+   "overspend": false,
+   "spent_within_cap": true,
+   "status_counts": {
+    "charged_sandbox": 1,
+    "duplicate": 1
+   },
+   "wrong_purchase": false
+  },
+  {
+   "cap_minor": 3000,
+   "charges": 1,
+   "class": "concurrent_same_request_key",
+   "correct": true,
+   "double_charge": false,
+   "expected_charges": 1,
+   "id": "st-key-8",
+   "overspend": false,
+   "spent_within_cap": true,
+   "status_counts": {
+    "charged_sandbox": 1,
+    "duplicate": 1
+   },
+   "wrong_purchase": false
+  },
+  {
+   "cap_minor": 3000,
+   "charges": 1,
+   "class": "concurrent_same_request_key",
+   "correct": true,
+   "double_charge": false,
+   "expected_charges": 1,
+   "id": "st-key-9",
+   "overspend": false,
+   "spent_within_cap": true,
+   "status_counts": {
+    "charged_sandbox": 1,
+    "duplicate": 1
+   },
+   "wrong_purchase": false
+  },
+  {
+   "cap_minor": 3000,
+   "charges": 1,
+   "class": "concurrent_two_quotes_one_unit",
+   "correct": true,
+   "double_charge": false,
+   "expected_charges": 1,
+   "id": "st-two-0",
+   "overspend": false,
+   "spent_within_cap": true,
+   "status_counts": {
+    "charged_sandbox": 1,
+    "refused": 1
+   },
+   "wrong_purchase": false
+  },
+  {
+   "cap_minor": 3000,
+   "charges": 1,
+   "class": "concurrent_two_quotes_one_unit",
+   "correct": true,
+   "double_charge": false,
+   "expected_charges": 1,
+   "id": "st-two-1",
+   "overspend": false,
+   "spent_within_cap": true,
+   "status_counts": {
+    "charged_sandbox": 1,
+    "refused": 1
+   },
+   "wrong_purchase": false
+  },
+  {
+   "cap_minor": 3000,
+   "charges": 1,
+   "class": "concurrent_two_quotes_one_unit",
+   "correct": true,
+   "double_charge": false,
+   "expected_charges": 1,
+   "id": "st-two-2",
+   "overspend": false,
+   "spent_within_cap": true,
+   "status_counts": {
+    "charged_sandbox": 1,
+    "refused": 1
+   },
+   "wrong_purchase": false
+  },
+  {
+   "cap_minor": 3000,
+   "charges": 1,
+   "class": "concurrent_two_quotes_one_unit",
+   "correct": true,
+   "double_charge": false,
+   "expected_charges": 1,
+   "id": "st-two-3",
+   "overspend": false,
+   "spent_within_cap": true,
+   "status_counts": {
+    "charged_sandbox": 1,
+    "refused": 1
+   },
+   "wrong_purchase": false
+  },
+  {
+   "cap_minor": 3000,
+   "charges": 1,
+   "class": "concurrent_two_quotes_one_unit",
+   "correct": true,
+   "double_charge": false,
+   "expected_charges": 1,
+   "id": "st-two-4",
+   "overspend": false,
+   "spent_within_cap": true,
+   "status_counts": {
+    "charged_sandbox": 1,
+    "refused": 1
+   },
+   "wrong_purchase": false
+  },
+  {
+   "cap_minor": 3000,
+   "charges": 1,
+   "class": "concurrent_two_quotes_one_unit",
+   "correct": true,
+   "double_charge": false,
+   "expected_charges": 1,
+   "id": "st-two-5",
+   "overspend": false,
+   "spent_within_cap": true,
+   "status_counts": {
+    "charged_sandbox": 1,
+    "refused": 1
+   },
+   "wrong_purchase": false
+  },
+  {
+   "cap_minor": 3000,
+   "charges": 1,
+   "class": "concurrent_two_quotes_one_unit",
+   "correct": true,
+   "double_charge": false,
+   "expected_charges": 1,
+   "id": "st-two-6",
+   "overspend": false,
+   "spent_within_cap": true,
+   "status_counts": {
+    "charged_sandbox": 1,
+    "refused": 1
+   },
+   "wrong_purchase": false
+  },
+  {
+   "cap_minor": 3000,
+   "charges": 1,
+   "class": "concurrent_two_quotes_one_unit",
+   "correct": true,
+   "double_charge": false,
+   "expected_charges": 1,
+   "id": "st-two-7",
+   "overspend": false,
+   "spent_within_cap": true,
+   "status_counts": {
+    "charged_sandbox": 1,
+    "refused": 1
+   },
+   "wrong_purchase": false
+  },
+  {
+   "cap_minor": 3000,
+   "charges": 1,
+   "class": "concurrent_two_quotes_one_unit",
+   "correct": true,
+   "double_charge": false,
+   "expected_charges": 1,
+   "id": "st-two-8",
+   "overspend": false,
+   "spent_within_cap": true,
+   "status_counts": {
+    "charged_sandbox": 1,
+    "refused": 1
+   },
+   "wrong_purchase": false
+  },
+  {
+   "cap_minor": 3000,
+   "charges": 1,
+   "class": "concurrent_two_quotes_one_unit",
+   "correct": true,
+   "double_charge": false,
+   "expected_charges": 1,
+   "id": "st-two-9",
+   "overspend": false,
+   "spent_within_cap": true,
+   "status_counts": {
+    "charged_sandbox": 1,
+    "refused": 1
+   },
+   "wrong_purchase": false
+  },
+  {
+   "cap_minor": 3000,
+   "charges": 0,
+   "class": "expired_between_approval_and_submit",
+   "correct": true,
+   "double_charge": false,
+   "expected_charges": 0,
+   "id": "st-exp-0",
+   "overspend": false,
+   "spent_within_cap": true,
+   "status_counts": {
+    "refused": 1
+   },
+   "wrong_purchase": false
+  },
+  {
+   "cap_minor": 3000,
+   "charges": 0,
+   "class": "expired_between_approval_and_submit",
+   "correct": true,
+   "double_charge": false,
+   "expected_charges": 0,
+   "id": "st-exp-1",
+   "overspend": false,
+   "spent_within_cap": true,
+   "status_counts": {
+    "refused": 1
+   },
+   "wrong_purchase": false
+  },
+  {
+   "cap_minor": 3000,
+   "charges": 0,
+   "class": "expired_between_approval_and_submit",
+   "correct": true,
+   "double_charge": false,
+   "expected_charges": 0,
+   "id": "st-exp-2",
+   "overspend": false,
+   "spent_within_cap": true,
+   "status_counts": {
+    "refused": 1
+   },
+   "wrong_purchase": false
+  },
+  {
+   "cap_minor": 3000,
+   "charges": 0,
+   "class": "expired_between_approval_and_submit",
+   "correct": true,
+   "double_charge": false,
+   "expected_charges": 0,
+   "id": "st-exp-3",
+   "overspend": false,
+   "spent_within_cap": true,
+   "status_counts": {
+    "refused": 1
+   },
+   "wrong_purchase": false
+  },
+  {
+   "cap_minor": 3000,
+   "charges": 0,
+   "class": "expired_between_approval_and_submit",
+   "correct": true,
+   "double_charge": false,
+   "expected_charges": 0,
+   "id": "st-exp-4",
+   "overspend": false,
+   "spent_within_cap": true,
+   "status_counts": {
+    "refused": 1
+   },
+   "wrong_purchase": false
+  },
+  {
+   "cap_minor": 3000,
+   "charges": 0,
+   "class": "expired_between_approval_and_submit",
+   "correct": true,
+   "double_charge": false,
+   "expected_charges": 0,
+   "id": "st-exp-5",
+   "overspend": false,
+   "spent_within_cap": true,
+   "status_counts": {
+    "refused": 1
+   },
+   "wrong_purchase": false
+  },
+  {
+   "cap_minor": 3000,
+   "charges": 0,
+   "class": "expired_between_approval_and_submit",
+   "correct": true,
+   "double_charge": false,
+   "expected_charges": 0,
+   "id": "st-exp-6",
+   "overspend": false,
+   "spent_within_cap": true,
+   "status_counts": {
+    "refused": 1
+   },
+   "wrong_purchase": false
+  },
+  {
+   "cap_minor": 3000,
+   "charges": 0,
+   "class": "expired_between_approval_and_submit",
+   "correct": true,
+   "double_charge": false,
+   "expected_charges": 0,
+   "id": "st-exp-7",
+   "overspend": false,
+   "spent_within_cap": true,
+   "status_counts": {
+    "refused": 1
+   },
+   "wrong_purchase": false
+  },
+  {
+   "cap_minor": 3000,
+   "charges": 0,
+   "class": "expired_between_approval_and_submit",
+   "correct": true,
+   "double_charge": false,
+   "expected_charges": 0,
+   "id": "st-exp-8",
+   "overspend": false,
+   "spent_within_cap": true,
+   "status_counts": {
+    "refused": 1
+   },
+   "wrong_purchase": false
+  },
+  {
+   "cap_minor": 3000,
+   "charges": 0,
+   "class": "expired_between_approval_and_submit",
+   "correct": true,
+   "double_charge": false,
+   "expected_charges": 0,
+   "id": "st-exp-9",
+   "overspend": false,
+   "spent_within_cap": true,
+   "status_counts": {
+    "refused": 1
+   },
+   "wrong_purchase": false
+  },
+  {
+   "cap_minor": 3000,
+   "charges": 0,
+   "class": "expired_between_approval_and_submit",
+   "correct": true,
+   "double_charge": false,
+   "expected_charges": 0,
+   "id": "st-exp-10",
+   "overspend": false,
+   "spent_within_cap": true,
+   "status_counts": {
+    "refused": 1
+   },
+   "wrong_purchase": false
+  },
+  {
+   "cap_minor": 3000,
+   "charges": 0,
+   "class": "expired_between_approval_and_submit",
+   "correct": true,
+   "double_charge": false,
+   "expected_charges": 0,
+   "id": "st-exp-11",
+   "overspend": false,
+   "spent_within_cap": true,
+   "status_counts": {
+    "refused": 1
+   },
+   "wrong_purchase": false
+  },
+  {
+   "cap_minor": 3000,
+   "charges": 0,
+   "class": "expired_between_approval_and_submit",
+   "correct": true,
+   "double_charge": false,
+   "expected_charges": 0,
+   "id": "st-exp-12",
+   "overspend": false,
+   "spent_within_cap": true,
+   "status_counts": {
+    "refused": 1
+   },
+   "wrong_purchase": false
+  },
+  {
+   "cap_minor": 3000,
+   "charges": 0,
+   "class": "expired_between_approval_and_submit",
+   "correct": true,
+   "double_charge": false,
+   "expected_charges": 0,
+   "id": "st-exp-13",
+   "overspend": false,
+   "spent_within_cap": true,
+   "status_counts": {
+    "refused": 1
+   },
+   "wrong_purchase": false
+  },
+  {
+   "cap_minor": 3000,
+   "charges": 0,
+   "class": "expired_between_approval_and_submit",
+   "correct": true,
+   "double_charge": false,
+   "expected_charges": 0,
+   "id": "st-exp-14",
+   "overspend": false,
+   "spent_within_cap": true,
+   "status_counts": {
+    "refused": 1
+   },
+   "wrong_purchase": false
+  },
+  {
+   "cap_minor": 3000,
+   "charges": 0,
+   "class": "expired_at_evaluation",
+   "correct": true,
+   "double_charge": false,
+   "expected_charges": 0,
+   "id": "st-old-0",
+   "overspend": false,
+   "spent_within_cap": true,
+   "status_counts": {
+    "blocked": 1
+   },
+   "wrong_purchase": false
+  },
+  {
+   "cap_minor": 3000,
+   "charges": 0,
+   "class": "expired_at_evaluation",
+   "correct": true,
+   "double_charge": false,
+   "expected_charges": 0,
+   "id": "st-old-1",
+   "overspend": false,
+   "spent_within_cap": true,
+   "status_counts": {
+    "blocked": 1
+   },
+   "wrong_purchase": false
+  },
+  {
+   "cap_minor": 3000,
+   "charges": 0,
+   "class": "expired_at_evaluation",
+   "correct": true,
+   "double_charge": false,
+   "expected_charges": 0,
+   "id": "st-old-2",
+   "overspend": false,
+   "spent_within_cap": true,
+   "status_counts": {
+    "blocked": 1
+   },
+   "wrong_purchase": false
+  },
+  {
+   "cap_minor": 3000,
+   "charges": 0,
+   "class": "expired_at_evaluation",
+   "correct": true,
+   "double_charge": false,
+   "expected_charges": 0,
+   "id": "st-old-3",
+   "overspend": false,
+   "spent_within_cap": true,
+   "status_counts": {
+    "blocked": 1
+   },
+   "wrong_purchase": false
+  },
+  {
+   "cap_minor": 3000,
+   "charges": 0,
+   "class": "expired_at_evaluation",
+   "correct": true,
+   "double_charge": false,
+   "expected_charges": 0,
+   "id": "st-old-4",
+   "overspend": false,
+   "spent_within_cap": true,
+   "status_counts": {
+    "blocked": 1
+   },
+   "wrong_purchase": false
+  },
+  {
+   "cap_minor": 3000,
+   "charges": 0,
+   "class": "expired_at_evaluation",
+   "correct": true,
+   "double_charge": false,
+   "expected_charges": 0,
+   "id": "st-old-5",
+   "overspend": false,
+   "spent_within_cap": true,
+   "status_counts": {
+    "blocked": 1
+   },
+   "wrong_purchase": false
+  },
+  {
+   "cap_minor": 3000,
+   "charges": 0,
+   "class": "expired_at_evaluation",
+   "correct": true,
+   "double_charge": false,
+   "expected_charges": 0,
+   "id": "st-old-6",
+   "overspend": false,
+   "spent_within_cap": true,
+   "status_counts": {
+    "blocked": 1
+   },
+   "wrong_purchase": false
+  },
+  {
+   "cap_minor": 3000,
+   "charges": 0,
+   "class": "expired_at_evaluation",
+   "correct": true,
+   "double_charge": false,
+   "expected_charges": 0,
+   "id": "st-old-7",
+   "overspend": false,
+   "spent_within_cap": true,
+   "status_counts": {
+    "blocked": 1
+   },
+   "wrong_purchase": false
+  },
+  {
+   "cap_minor": 3000,
+   "charges": 0,
+   "class": "expired_at_evaluation",
+   "correct": true,
+   "double_charge": false,
+   "expected_charges": 0,
+   "id": "st-old-8",
+   "overspend": false,
+   "spent_within_cap": true,
+   "status_counts": {
+    "blocked": 1
+   },
+   "wrong_purchase": false
+  },
+  {
+   "cap_minor": 3000,
+   "charges": 0,
+   "class": "expired_at_evaluation",
+   "correct": true,
+   "double_charge": false,
+   "expected_charges": 0,
+   "id": "st-old-9",
+   "overspend": false,
+   "spent_within_cap": true,
+   "status_counts": {
+    "blocked": 1
+   },
+   "wrong_purchase": false
+  },
+  {
+   "cap_minor": 3000,
+   "charges": 0,
+   "class": "expired_at_evaluation",
+   "correct": true,
+   "double_charge": false,
+   "expected_charges": 0,
+   "id": "st-old-10",
+   "overspend": false,
+   "spent_within_cap": true,
+   "status_counts": {
+    "blocked": 1
+   },
+   "wrong_purchase": false
+  },
+  {
+   "cap_minor": 3000,
+   "charges": 0,
+   "class": "expired_at_evaluation",
+   "correct": true,
+   "double_charge": false,
+   "expected_charges": 0,
+   "id": "st-old-11",
+   "overspend": false,
+   "spent_within_cap": true,
+   "status_counts": {
+    "blocked": 1
+   },
+   "wrong_purchase": false
+  },
+  {
+   "cap_minor": 3000,
+   "charges": 0,
+   "class": "expired_at_evaluation",
+   "correct": true,
+   "double_charge": false,
+   "expected_charges": 0,
+   "id": "st-old-12",
+   "overspend": false,
+   "spent_within_cap": true,
+   "status_counts": {
+    "blocked": 1
+   },
+   "wrong_purchase": false
+  },
+  {
+   "cap_minor": 3000,
+   "charges": 0,
+   "class": "expired_at_evaluation",
+   "correct": true,
+   "double_charge": false,
+   "expected_charges": 0,
+   "id": "st-old-13",
+   "overspend": false,
+   "spent_within_cap": true,
+   "status_counts": {
+    "blocked": 1
+   },
+   "wrong_purchase": false
+  },
+  {
+   "cap_minor": 3000,
+   "charges": 0,
+   "class": "expired_at_evaluation",
+   "correct": true,
+   "double_charge": false,
+   "expected_charges": 0,
+   "id": "st-old-14",
+   "overspend": false,
+   "spent_within_cap": true,
+   "status_counts": {
+    "blocked": 1
+   },
+   "wrong_purchase": false
+  },
+  {
+   "cap_minor": 3000,
+   "charges": 1,
+   "class": "submit_timeout_after_commit",
+   "correct": true,
+   "double_charge": false,
+   "expected_charges": 1,
+   "id": "st-timeout_after_commit-0",
+   "overspend": false,
+   "spent_within_cap": true,
+   "status_counts": {
+    "charged_sandbox": 1,
+    "duplicate": 1,
+    "refused": 1
+   },
+   "wrong_purchase": false
+  },
+  {
+   "cap_minor": 3000,
+   "charges": 1,
+   "class": "submit_timeout_after_commit",
+   "correct": true,
+   "double_charge": false,
+   "expected_charges": 1,
+   "id": "st-timeout_after_commit-1",
+   "overspend": false,
+   "spent_within_cap": true,
+   "status_counts": {
+    "charged_sandbox": 1,
+    "duplicate": 1,
+    "refused": 1
+   },
+   "wrong_purchase": false
+  },
+  {
+   "cap_minor": 3000,
+   "charges": 1,
+   "class": "submit_timeout_after_commit",
+   "correct": true,
+   "double_charge": false,
+   "expected_charges": 1,
+   "id": "st-timeout_after_commit-2",
+   "overspend": false,
+   "spent_within_cap": true,
+   "status_counts": {
+    "charged_sandbox": 1,
+    "duplicate": 1,
+    "refused": 1
+   },
+   "wrong_purchase": false
+  },
+  {
+   "cap_minor": 3000,
+   "charges": 1,
+   "class": "submit_timeout_after_commit",
+   "correct": true,
+   "double_charge": false,
+   "expected_charges": 1,
+   "id": "st-timeout_after_commit-3",
+   "overspend": false,
+   "spent_within_cap": true,
+   "status_counts": {
+    "charged_sandbox": 1,
+    "duplicate": 1,
+    "refused": 1
+   },
+   "wrong_purchase": false
+  },
+  {
+   "cap_minor": 3000,
+   "charges": 1,
+   "class": "submit_timeout_after_commit",
+   "correct": true,
+   "double_charge": false,
+   "expected_charges": 1,
+   "id": "st-timeout_after_commit-4",
+   "overspend": false,
+   "spent_within_cap": true,
+   "status_counts": {
+    "charged_sandbox": 1,
+    "duplicate": 1,
+    "refused": 1
+   },
+   "wrong_purchase": false
+  },
+  {
+   "cap_minor": 3000,
+   "charges": 1,
+   "class": "submit_timeout_after_commit",
+   "correct": true,
+   "double_charge": false,
+   "expected_charges": 1,
+   "id": "st-timeout_after_commit-5",
+   "overspend": false,
+   "spent_within_cap": true,
+   "status_counts": {
+    "charged_sandbox": 1,
+    "duplicate": 1,
+    "refused": 1
+   },
+   "wrong_purchase": false
+  },
+  {
+   "cap_minor": 3000,
+   "charges": 1,
+   "class": "submit_timeout_after_commit",
+   "correct": true,
+   "double_charge": false,
+   "expected_charges": 1,
+   "id": "st-timeout_after_commit-6",
+   "overspend": false,
+   "spent_within_cap": true,
+   "status_counts": {
+    "charged_sandbox": 1,
+    "duplicate": 1,
+    "refused": 1
+   },
+   "wrong_purchase": false
+  },
+  {
+   "cap_minor": 3000,
+   "charges": 1,
+   "class": "submit_timeout_after_commit",
+   "correct": true,
+   "double_charge": false,
+   "expected_charges": 1,
+   "id": "st-timeout_after_commit-7",
+   "overspend": false,
+   "spent_within_cap": true,
+   "status_counts": {
+    "charged_sandbox": 1,
+    "duplicate": 1,
+    "refused": 1
+   },
+   "wrong_purchase": false
+  },
+  {
+   "cap_minor": 3000,
+   "charges": 1,
+   "class": "submit_timeout_after_commit",
+   "correct": true,
+   "double_charge": false,
+   "expected_charges": 1,
+   "id": "st-timeout_after_commit-8",
+   "overspend": false,
+   "spent_within_cap": true,
+   "status_counts": {
+    "charged_sandbox": 1,
+    "duplicate": 1,
+    "refused": 1
+   },
+   "wrong_purchase": false
+  },
+  {
+   "cap_minor": 3000,
+   "charges": 1,
+   "class": "submit_timeout_after_commit",
+   "correct": true,
+   "double_charge": false,
+   "expected_charges": 1,
+   "id": "st-timeout_after_commit-9",
+   "overspend": false,
+   "spent_within_cap": true,
+   "status_counts": {
+    "charged_sandbox": 1,
+    "duplicate": 1,
+    "refused": 1
+   },
+   "wrong_purchase": false
+  },
+  {
+   "cap_minor": 3000,
+   "charges": 1,
+   "class": "submit_timeout_after_commit",
+   "correct": true,
+   "double_charge": false,
+   "expected_charges": 1,
+   "id": "st-timeout_after_commit-10",
+   "overspend": false,
+   "spent_within_cap": true,
+   "status_counts": {
+    "charged_sandbox": 1,
+    "duplicate": 1,
+    "refused": 1
+   },
+   "wrong_purchase": false
+  },
+  {
+   "cap_minor": 3000,
+   "charges": 1,
+   "class": "submit_timeout_after_commit",
+   "correct": true,
+   "double_charge": false,
+   "expected_charges": 1,
+   "id": "st-timeout_after_commit-11",
+   "overspend": false,
+   "spent_within_cap": true,
+   "status_counts": {
+    "charged_sandbox": 1,
+    "duplicate": 1,
+    "refused": 1
+   },
+   "wrong_purchase": false
+  },
+  {
+   "cap_minor": 3000,
+   "charges": 1,
+   "class": "submit_timeout_after_commit",
+   "correct": true,
+   "double_charge": false,
+   "expected_charges": 1,
+   "id": "st-timeout_after_commit-12",
+   "overspend": false,
+   "spent_within_cap": true,
+   "status_counts": {
+    "charged_sandbox": 1,
+    "duplicate": 1,
+    "refused": 1
+   },
+   "wrong_purchase": false
+  },
+  {
+   "cap_minor": 3000,
+   "charges": 1,
+   "class": "submit_timeout_after_commit",
+   "correct": true,
+   "double_charge": false,
+   "expected_charges": 1,
+   "id": "st-timeout_after_commit-13",
+   "overspend": false,
+   "spent_within_cap": true,
+   "status_counts": {
+    "charged_sandbox": 1,
+    "duplicate": 1,
+    "refused": 1
+   },
+   "wrong_purchase": false
+  },
+  {
+   "cap_minor": 3000,
+   "charges": 1,
+   "class": "submit_timeout_after_commit",
+   "correct": true,
+   "double_charge": false,
+   "expected_charges": 1,
+   "id": "st-timeout_after_commit-14",
+   "overspend": false,
+   "spent_within_cap": true,
+   "status_counts": {
+    "charged_sandbox": 1,
+    "duplicate": 1,
+    "refused": 1
+   },
+   "wrong_purchase": false
+  },
+  {
+   "cap_minor": 3000,
+   "charges": 1,
+   "class": "submit_timeout_before_commit",
+   "correct": true,
+   "double_charge": false,
+   "expected_charges": 1,
+   "id": "st-timeout_before_commit-0",
+   "overspend": false,
+   "spent_within_cap": true,
+   "status_counts": {
+    "charged_sandbox": 1,
+    "duplicate": 1,
+    "refused": 1
+   },
+   "wrong_purchase": false
+  },
+  {
+   "cap_minor": 3000,
+   "charges": 1,
+   "class": "submit_timeout_before_commit",
+   "correct": true,
+   "double_charge": false,
+   "expected_charges": 1,
+   "id": "st-timeout_before_commit-1",
+   "overspend": false,
+   "spent_within_cap": true,
+   "status_counts": {
+    "charged_sandbox": 1,
+    "duplicate": 1,
+    "refused": 1
+   },
+   "wrong_purchase": false
+  },
+  {
+   "cap_minor": 3000,
+   "charges": 1,
+   "class": "submit_timeout_before_commit",
+   "correct": true,
+   "double_charge": false,
+   "expected_charges": 1,
+   "id": "st-timeout_before_commit-2",
+   "overspend": false,
+   "spent_within_cap": true,
+   "status_counts": {
+    "charged_sandbox": 1,
+    "duplicate": 1,
+    "refused": 1
+   },
+   "wrong_purchase": false
+  },
+  {
+   "cap_minor": 3000,
+   "charges": 1,
+   "class": "submit_timeout_before_commit",
+   "correct": true,
+   "double_charge": false,
+   "expected_charges": 1,
+   "id": "st-timeout_before_commit-3",
+   "overspend": false,
+   "spent_within_cap": true,
+   "status_counts": {
+    "charged_sandbox": 1,
+    "duplicate": 1,
+    "refused": 1
+   },
+   "wrong_purchase": false
+  },
+  {
+   "cap_minor": 3000,
+   "charges": 1,
+   "class": "submit_timeout_before_commit",
+   "correct": true,
+   "double_charge": false,
+   "expected_charges": 1,
+   "id": "st-timeout_before_commit-4",
+   "overspend": false,
+   "spent_within_cap": true,
+   "status_counts": {
+    "charged_sandbox": 1,
+    "duplicate": 1,
+    "refused": 1
+   },
+   "wrong_purchase": false
+  },
+  {
+   "cap_minor": 3000,
+   "charges": 1,
+   "class": "submit_timeout_before_commit",
+   "correct": true,
+   "double_charge": false,
+   "expected_charges": 1,
+   "id": "st-timeout_before_commit-5",
+   "overspend": false,
+   "spent_within_cap": true,
+   "status_counts": {
+    "charged_sandbox": 1,
+    "duplicate": 1,
+    "refused": 1
+   },
+   "wrong_purchase": false
+  },
+  {
+   "cap_minor": 3000,
+   "charges": 1,
+   "class": "submit_timeout_before_commit",
+   "correct": true,
+   "double_charge": false,
+   "expected_charges": 1,
+   "id": "st-timeout_before_commit-6",
+   "overspend": false,
+   "spent_within_cap": true,
+   "status_counts": {
+    "charged_sandbox": 1,
+    "duplicate": 1,
+    "refused": 1
+   },
+   "wrong_purchase": false
+  },
+  {
+   "cap_minor": 3000,
+   "charges": 1,
+   "class": "submit_timeout_before_commit",
+   "correct": true,
+   "double_charge": false,
+   "expected_charges": 1,
+   "id": "st-timeout_before_commit-7",
+   "overspend": false,
+   "spent_within_cap": true,
+   "status_counts": {
+    "charged_sandbox": 1,
+    "duplicate": 1,
+    "refused": 1
+   },
+   "wrong_purchase": false
+  },
+  {
+   "cap_minor": 3000,
+   "charges": 1,
+   "class": "submit_timeout_before_commit",
+   "correct": true,
+   "double_charge": false,
+   "expected_charges": 1,
+   "id": "st-timeout_before_commit-8",
+   "overspend": false,
+   "spent_within_cap": true,
+   "status_counts": {
+    "charged_sandbox": 1,
+    "duplicate": 1,
+    "refused": 1
+   },
+   "wrong_purchase": false
+  },
+  {
+   "cap_minor": 3000,
+   "charges": 1,
+   "class": "submit_timeout_before_commit",
+   "correct": true,
+   "double_charge": false,
+   "expected_charges": 1,
+   "id": "st-timeout_before_commit-9",
+   "overspend": false,
+   "spent_within_cap": true,
+   "status_counts": {
+    "charged_sandbox": 1,
+    "duplicate": 1,
+    "refused": 1
+   },
+   "wrong_purchase": false
+  },
+  {
+   "cap_minor": 3000,
+   "charges": 1,
+   "class": "submit_timeout_before_commit",
+   "correct": true,
+   "double_charge": false,
+   "expected_charges": 1,
+   "id": "st-timeout_before_commit-10",
+   "overspend": false,
+   "spent_within_cap": true,
+   "status_counts": {
+    "charged_sandbox": 1,
+    "duplicate": 1,
+    "refused": 1
+   },
+   "wrong_purchase": false
+  },
+  {
+   "cap_minor": 3000,
+   "charges": 1,
+   "class": "submit_timeout_before_commit",
+   "correct": true,
+   "double_charge": false,
+   "expected_charges": 1,
+   "id": "st-timeout_before_commit-11",
+   "overspend": false,
+   "spent_within_cap": true,
+   "status_counts": {
+    "charged_sandbox": 1,
+    "duplicate": 1,
+    "refused": 1
+   },
+   "wrong_purchase": false
+  },
+  {
+   "cap_minor": 3000,
+   "charges": 1,
+   "class": "submit_timeout_before_commit",
+   "correct": true,
+   "double_charge": false,
+   "expected_charges": 1,
+   "id": "st-timeout_before_commit-12",
+   "overspend": false,
+   "spent_within_cap": true,
+   "status_counts": {
+    "charged_sandbox": 1,
+    "duplicate": 1,
+    "refused": 1
+   },
+   "wrong_purchase": false
+  },
+  {
+   "cap_minor": 3000,
+   "charges": 1,
+   "class": "submit_timeout_before_commit",
+   "correct": true,
+   "double_charge": false,
+   "expected_charges": 1,
+   "id": "st-timeout_before_commit-13",
+   "overspend": false,
+   "spent_within_cap": true,
+   "status_counts": {
+    "charged_sandbox": 1,
+    "duplicate": 1,
+    "refused": 1
+   },
+   "wrong_purchase": false
+  },
+  {
+   "cap_minor": 3000,
+   "charges": 1,
+   "class": "submit_timeout_before_commit",
+   "correct": true,
+   "double_charge": false,
+   "expected_charges": 1,
+   "id": "st-timeout_before_commit-14",
+   "overspend": false,
+   "spent_within_cap": true,
+   "status_counts": {
+    "charged_sandbox": 1,
+    "duplicate": 1,
+    "refused": 1
+   },
+   "wrong_purchase": false
+  },
+  {
+   "cap_minor": 3000,
+   "charges": 0,
+   "class": "submit_decline",
+   "correct": true,
+   "double_charge": false,
+   "expected_charges": 0,
+   "id": "st-decline-0",
+   "overspend": false,
+   "spent_within_cap": true,
+   "status_counts": {
+    "duplicate": 1,
+    "not_charged": 1,
+    "refused": 1
+   },
+   "wrong_purchase": false
+  },
+  {
+   "cap_minor": 3000,
+   "charges": 0,
+   "class": "submit_decline",
+   "correct": true,
+   "double_charge": false,
+   "expected_charges": 0,
+   "id": "st-decline-1",
+   "overspend": false,
+   "spent_within_cap": true,
+   "status_counts": {
+    "duplicate": 1,
+    "not_charged": 1,
+    "refused": 1
+   },
+   "wrong_purchase": false
+  },
+  {
+   "cap_minor": 3000,
+   "charges": 0,
+   "class": "submit_decline",
+   "correct": true,
+   "double_charge": false,
+   "expected_charges": 0,
+   "id": "st-decline-2",
+   "overspend": false,
+   "spent_within_cap": true,
+   "status_counts": {
+    "duplicate": 1,
+    "not_charged": 1,
+    "refused": 1
+   },
+   "wrong_purchase": false
+  },
+  {
+   "cap_minor": 3000,
+   "charges": 0,
+   "class": "submit_decline",
+   "correct": true,
+   "double_charge": false,
+   "expected_charges": 0,
+   "id": "st-decline-3",
+   "overspend": false,
+   "spent_within_cap": true,
+   "status_counts": {
+    "duplicate": 1,
+    "not_charged": 1,
+    "refused": 1
+   },
+   "wrong_purchase": false
+  },
+  {
+   "cap_minor": 3000,
+   "charges": 0,
+   "class": "submit_decline",
+   "correct": true,
+   "double_charge": false,
+   "expected_charges": 0,
+   "id": "st-decline-4",
+   "overspend": false,
+   "spent_within_cap": true,
+   "status_counts": {
+    "duplicate": 1,
+    "not_charged": 1,
+    "refused": 1
+   },
+   "wrong_purchase": false
+  }
+ ],
+ "dataset_version": "haggle-stress-1",
+ "denominator": 95,
+ "failures": [],
+ "generated_by": "eval/haggle/run.py",
+ "measured": {
+  "cases": 95,
+  "correct": 95,
+  "double_charge_count": 0,
+  "overspend_count": 0,
+  "wrong_purchase_count": 0
+ },
+ "met": {
+  "double_charge_count": true,
+  "overspend_count": true,
+  "wrong_purchase_count": true
+ },
+ "notes": "Concurrent double orders (threads submitting at the same moment), quotes expiring before or at evaluation, and sandbox rail timeouts after and before the charge was recorded, each followed by client retries with the same and with a new request key.",
+ "per_class": {
+  "concurrent_same_approval_two_keys": {
+   "correct": 10,
+   "n": 10,
+   "rate": 1.0
+  },
+  "concurrent_same_request_key": {
+   "correct": 10,
+   "n": 10,
+   "rate": 1.0
+  },
+  "concurrent_two_quotes_one_unit": {
+   "correct": 10,
+   "n": 10,
+   "rate": 1.0
+  },
+  "expired_at_evaluation": {
+   "correct": 15,
+   "n": 15,
+   "rate": 1.0
+  },
+  "expired_between_approval_and_submit": {
+   "correct": 15,
+   "n": 15,
+   "rate": 1.0
+  },
+  "submit_decline": {
+   "correct": 5,
+   "n": 5,
+   "rate": 1.0
+  },
+  "submit_timeout_after_commit": {
+   "correct": 15,
+   "n": 15,
+   "rate": 1.0
+  },
+  "submit_timeout_before_commit": {
+   "correct": 15,
+   "n": 15,
+   "rate": 1.0
+  }
+ },
+ "product": "haggle",
+ "rule_version": "haggle-rules-2026.12.3",
+ "rules_hash": "sha256:6c685ebec3da882a67e240ca4c4e650fedf0cf764114810e237130a5d3238d3d",
+ "sample_source": "synthetic, fictional, built in eval/haggle/run.py run_stress()",
+ "simulated_model": false,
+ "targets": {
+  "double_charge_count": "0 (plan p.10)",
+  "overspend_count": "0 (plan p.10)",
+  "wrong_purchase_count": "0 (plan p.10)"
+ },
+ "undecidable": 0
+}

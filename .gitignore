@@ -1,0 +1,7 @@
+.dk-data/
+__pycache__/
+*.pyc
+.cache/
+*.local.json
+.DS_Store
+.mac-run/

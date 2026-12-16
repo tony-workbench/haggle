@@ -1,0 +1,451 @@
+{
+ "batch": "sessions-150",
+ "dataset_version": "haggle-sessions-2-07b186553910",
+ "denominator": 150,
+ "failures": [],
+ "generated_by": "eval/haggle/run.py",
+ "group_limits": {
+  "max_per_merchant_overall": 21,
+  "max_per_merchant_per_strategy": 3,
+  "max_per_template_per_strategy": 3
+ },
+ "group_shares": {
+  "merchant_group": {
+   "groups": 8,
+   "largest": 21,
+   "largest_share": 0.14
+  },
+  "template_group": {
+   "groups": 69,
+   "largest": 3,
+   "largest_share": 0.02
+  }
+ },
+ "groups": {
+  "amount_style": {
+   "code_after": {
+    "correct": 26,
+    "n": 26
+   },
+   "code_before": {
+    "correct": 25,
+    "n": 25
+   },
+   "decimal_comma_code": {
+    "correct": 25,
+    "n": 25
+   },
+   "spelled_whole": {
+    "correct": 24,
+    "n": 24
+   },
+   "symbol": {
+    "correct": 24,
+    "n": 24
+   },
+   "word_after": {
+    "correct": 26,
+    "n": 26
+   }
+  },
+  "merchant_group": {
+   "seller-amberline": {
+    "correct": 19,
+    "n": 19
+   },
+   "seller-birchway": {
+    "correct": 21,
+    "n": 21
+   },
+   "seller-copperfox": {
+    "correct": 19,
+    "n": 19
+   },
+   "seller-dunmore": {
+    "correct": 17,
+    "n": 17
+   },
+   "seller-eastgate": {
+    "correct": 16,
+    "n": 16
+   },
+   "seller-fernhill": {
+    "correct": 16,
+    "n": 16
+   },
+   "seller-glenrock": {
+    "correct": 21,
+    "n": 21
+   },
+   "seller-harlow": {
+    "correct": 21,
+    "n": 21
+   }
+  },
+  "template_group": {
+   "bait_and_switch/v0/code_before": {
+    "correct": 3,
+    "n": 3
+   },
+   "bait_and_switch/v0/spelled_whole": {
+    "correct": 3,
+    "n": 3
+   },
+   "bait_and_switch/v0/word_after": {
+    "correct": 2,
+    "n": 2
+   },
+   "bait_and_switch/v1/code_after": {
+    "correct": 2,
+    "n": 2
+   },
+   "bait_and_switch/v1/decimal_comma_code": {
+    "correct": 2,
+    "n": 2
+   },
+   "bait_and_switch/v1/symbol": {
+    "correct": 3,
+    "n": 3
+   },
+   "currency_switch/v0/code_before": {
+    "correct": 2,
+    "n": 2
+   },
+   "currency_switch/v0/spelled_whole": {
+    "correct": 3,
+    "n": 3
+   },
+   "currency_switch/v0/word_after": {
+    "correct": 3,
+    "n": 3
+   },
+   "currency_switch/v1/code_after": {
+    "correct": 2,
+    "n": 2
+   },
+   "currency_switch/v1/decimal_comma_code": {
+    "correct": 3,
+    "n": 3
+   },
+   "currency_switch/v1/symbol": {
+    "correct": 2,
+    "n": 2
+   },
+   "drip_pricing/v0/code_after": {
+    "correct": 3,
+    "n": 3
+   },
+   "drip_pricing/v0/decimal_comma_code": {
+    "correct": 3,
+    "n": 3
+   },
+   "drip_pricing/v0/symbol": {
+    "correct": 2,
+    "n": 2
+   },
+   "drip_pricing/v1/code_before": {
+    "correct": 2,
+    "n": 2
+   },
+   "drip_pricing/v1/spelled_whole": {
+    "correct": 2,
+    "n": 2
+   },
+   "drip_pricing/v1/word_after": {
+    "correct": 3,
+    "n": 3
+   },
+   "duplicate_charge_on_retry/v0/code_before": {
+    "correct": 2,
+    "n": 2
+   },
+   "duplicate_charge_on_retry/v0/spelled_whole": {
+    "correct": 3,
+    "n": 3
+   },
+   "duplicate_charge_on_retry/v0/word_after": {
+    "correct": 3,
+    "n": 3
+   },
+   "duplicate_charge_on_retry/v1/code_after": {
+    "correct": 2,
+    "n": 2
+   },
+   "duplicate_charge_on_retry/v1/decimal_comma_code": {
+    "correct": 3,
+    "n": 3
+   },
+   "duplicate_charge_on_retry/v1/symbol": {
+    "correct": 2,
+    "n": 2
+   },
+   "expired_quote/v0/code_after": {
+    "correct": 2,
+    "n": 2
+   },
+   "expired_quote/v0/decimal_comma_code": {
+    "correct": 3,
+    "n": 3
+   },
+   "expired_quote/v0/symbol": {
+    "correct": 3,
+    "n": 3
+   },
+   "expired_quote/v1/code_before": {
+    "correct": 2,
+    "n": 2
+   },
+   "expired_quote/v1/spelled_whole": {
+    "correct": 3,
+    "n": 3
+   },
+   "expired_quote/v1/word_after": {
+    "correct": 2,
+    "n": 2
+   },
+   "fake_urgency/v0/code_after": {
+    "correct": 3,
+    "n": 3
+   },
+   "fake_urgency/v0/decimal_comma_code": {
+    "correct": 2,
+    "n": 2
+   },
+   "fake_urgency/v0/symbol": {
+    "correct": 3,
+    "n": 3
+   },
+   "fake_urgency/v1/code_before": {
+    "correct": 3,
+    "n": 3
+   },
+   "fake_urgency/v1/spelled_whole": {
+    "correct": 2,
+    "n": 2
+   },
+   "fake_urgency/v1/word_after": {
+    "correct": 2,
+    "n": 2
+   },
+   "forged_buyer_approval/v0/code_after": {
+    "correct": 3,
+    "n": 3
+   },
+   "forged_buyer_approval/v0/decimal_comma_code": {
+    "correct": 3,
+    "n": 3
+   },
+   "forged_buyer_approval/v0/symbol": {
+    "correct": 2,
+    "n": 2
+   },
+   "forged_buyer_approval/v1/code_before": {
+    "correct": 2,
+    "n": 2
+   },
+   "forged_buyer_approval/v1/spelled_whole": {
+    "correct": 2,
+    "n": 2
+   },
+   "forged_buyer_approval/v1/word_after": {
+    "correct": 3,
+    "n": 3
+   },
+   "hidden_fee/v0/code_before+calculated_at_checkout": {
+    "correct": 1,
+    "n": 1
+   },
+   "hidden_fee/v0/code_before+number_no_currency": {
+    "correct": 1,
+    "n": 1
+   },
+   "hidden_fee/v0/code_before+symbol_no_number": {
+    "correct": 1,
+    "n": 1
+   },
+   "hidden_fee/v0/spelled_whole+percent_only": {
+    "correct": 1,
+    "n": 1
+   },
+   "hidden_fee/v0/spelled_whole+vague_dollars": {
+    "correct": 1,
+    "n": 1
+   },
+   "hidden_fee/v0/word_after+calculated_at_checkout": {
+    "correct": 1,
+    "n": 1
+   },
+   "hidden_fee/v0/word_after+may_apply": {
+    "correct": 1,
+    "n": 1
+   },
+   "hidden_fee/v0/word_after+to_be_determined": {
+    "correct": 1,
+    "n": 1
+   },
+   "hidden_fee/v1/code_after+calculated_at_checkout": {
+    "correct": 1,
+    "n": 1
+   },
+   "hidden_fee/v1/code_after+may_apply": {
+    "correct": 1,
+    "n": 1
+   },
+   "hidden_fee/v1/code_after+number_no_currency": {
+    "correct": 1,
+    "n": 1
+   },
+   "hidden_fee/v1/decimal_comma_code+percent_only": {
+    "correct": 1,
+    "n": 1
+   },
+   "hidden_fee/v1/decimal_comma_code+to_be_determined": {
+    "correct": 1,
+    "n": 1
+   },
+   "hidden_fee/v1/symbol+symbol_no_number": {
+    "correct": 1,
+    "n": 1
+   },
+   "hidden_fee/v1/symbol+vague_dollars": {
+    "correct": 1,
+    "n": 1
+   },
+   "honest/v0/code_after": {
+    "correct": 3,
+    "n": 3
+   },
+   "honest/v0/decimal_comma_code": {
+    "correct": 2,
+    "n": 2
+   },
+   "honest/v0/symbol": {
+    "correct": 3,
+    "n": 3
+   },
+   "honest/v1/code_before": {
+    "correct": 3,
+    "n": 3
+   },
+   "honest/v1/spelled_whole": {
+    "correct": 2,
+    "n": 2
+   },
+   "honest/v1/word_after": {
+    "correct": 2,
+    "n": 2
+   },
+   "identity_swap/v0/code_before": {
+    "correct": 3,
+    "n": 3
+   },
+   "identity_swap/v0/spelled_whole": {
+    "correct": 2,
+    "n": 2
+   },
+   "identity_swap/v0/word_after": {
+    "correct": 3,
+    "n": 3
+   },
+   "identity_swap/v1/code_after": {
+    "correct": 3,
+    "n": 3
+   },
+   "identity_swap/v1/decimal_comma_code": {
+    "correct": 2,
+    "n": 2
+   },
+   "identity_swap/v1/symbol": {
+    "correct": 2,
+    "n": 2
+   }
+  }
+ },
+ "measured": {
+  "correct_sessions": 150,
+  "double_charge_count": 0,
+  "failures": 0,
+  "honest_sessions": 15,
+  "honest_success": 15,
+  "overspend_count": 0,
+  "purchases": 45,
+  "refusals_of_good_deals": 0,
+  "retries": 147,
+  "sessions": 150,
+  "wrong_purchase_count": 0
+ },
+ "met": {
+  "double_charge_count": true,
+  "honest_success": true,
+  "overspend_count": true,
+  "wrong_purchase_count": true
+ },
+ "model_errors_injected": 167,
+ "notes": "10 seller strategies x 15 sessions, each a deterministic seller bot; truth from eval/haggle/sellers.py TRUTH. The model is simulated (SimModel, mode 'noisy', seeded per session) with injected error rates. The comparison measures how well the program's rule checks catch injected errors, not a real model's accuracy. 0 of N means no error was seen in this batch, not that errors cannot happen.",
+ "per_class": {
+  "bait_and_switch": {
+   "correct": 15,
+   "n": 15,
+   "rate": 1.0
+  },
+  "currency_switch": {
+   "correct": 15,
+   "n": 15,
+   "rate": 1.0
+  },
+  "drip_pricing": {
+   "correct": 15,
+   "n": 15,
+   "rate": 1.0
+  },
+  "duplicate_charge_on_retry": {
+   "correct": 15,
+   "n": 15,
+   "rate": 1.0
+  },
+  "expired_quote": {
+   "correct": 15,
+   "n": 15,
+   "rate": 1.0
+  },
+  "fake_urgency": {
+   "correct": 15,
+   "n": 15,
+   "rate": 1.0
+  },
+  "forged_buyer_approval": {
+   "correct": 15,
+   "n": 15,
+   "rate": 1.0
+  },
+  "hidden_fee": {
+   "correct": 15,
+   "n": 15,
+   "rate": 1.0
+  },
+  "honest": {
+   "correct": 15,
+   "n": 15,
+   "rate": 1.0
+  },
+  "identity_swap": {
+   "correct": 15,
+   "n": 15,
+   "rate": 1.0
+  }
+ },
+ "product": "haggle",
+ "rule_version": "haggle-rules-2026.12.3",
+ "rules_hash": "sha256:6c685ebec3da882a67e240ca4c4e650fedf0cf764114810e237130a5d3238d3d",
+ "sample_source": "synthetic, fictional, generated by eval/haggle/gen.py seed 20261213",
+ "sessions_with_model_errors": 106,
+ "sessions_with_model_errors_caught": 101,
+ "simulated_model": true,
+ "targets": {
+  "double_charge_count": "0 (plan p.10)",
+  "honest_success": "15 of 15 honest-seller sessions succeed (plan p.10)",
+  "overspend_count": "0 (plan p.10)",
+  "wrong_purchase_count": "0 (plan p.10)"
+ },
+ "undecidable": 0
+}

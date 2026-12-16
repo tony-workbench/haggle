@@ -1,0 +1,1006 @@
+{
+ "notice": "Fictional merchants for demos. Not real store policies.",
+ "records": [
+  {
+   "merchant_id": "harbor-and-pine",
+   "merchant_name": "Harbor & Pine Home Goods",
+   "region": "US",
+   "channel_scope": [
+    "online",
+    "store"
+   ],
+   "version": "2026-01-10",
+   "effective_from": "2026-01-10",
+   "effective_to": "2026-11-14",
+   "effective_from_basis": "page_text",
+   "fetched_at": "2026-12-01T17:00:00Z",
+   "snapshot_digest": "sha256:6d2ebcc5fc2d78652a163f085f908dec7b7074ee19e1a5e20410560e0b9296b5",
+   "snapshot_text": "Harbor & Pine Home Goods - Returns (fictional demo page)\nEffective January 10, 2026.\nMost items can be returned within 30 days of delivery. Start your return online or in any store.\nElectronics, including headphones and speakers, must be shipped back within 30 days of delivery.\nItems marked final sale cannot be returned.\nRefunds go back to the original payment method within 10 business days of receiving the return.\nReturn shipping is free for online orders. A 15% restocking fee applies to opened large appliances.\n",
+   "source_url": "https://harbor-and-pine.example/help/returns",
+   "reviewer": "demo-reviewer",
+   "review_status": "published",
+   "permitted_use": "fictional_demo",
+   "time_zone": "America/Los_Angeles",
+   "fields": {
+    "return_window": {
+     "status": "stated",
+     "value": {
+      "days": 30,
+      "start_event": "delivery",
+      "first_day_counts": null,
+      "day_type": null,
+      "final_action": null
+     },
+     "evidence": [
+      {
+       "source": "https://harbor-and-pine.example/help/returns",
+       "kind": "policy_snapshot",
+       "quote": "Most items can be returned within 30 days of delivery.",
+       "version": "2026-01-10",
+       "text_range": [
+        85,
+        139
+       ],
+       "permitted_use": "fictional_demo",
+       "locator": {
+        "url": "https://harbor-and-pine.example/help/returns"
+       },
+       "fetched_at": "2026-12-01T17:00:00Z",
+       "note": "fictional demo merchant"
+      }
+     ]
+    },
+    "category_exceptions": {
+     "status": "stated",
+     "value": [
+      {
+       "category": "electronics",
+       "examples": [
+        "headphones",
+        "speakers"
+       ],
+       "days": 30,
+       "start_event": "delivery",
+       "final_action": "ship",
+       "seller": "first_party",
+       "channel": "any"
+      }
+     ],
+     "evidence": [
+      {
+       "source": "https://harbor-and-pine.example/help/returns",
+       "kind": "policy_snapshot",
+       "quote": "Electronics, including headphones and speakers, must be shipped back within 30 days of delivery.",
+       "version": "2026-01-10",
+       "text_range": [
+        182,
+        278
+       ],
+       "permitted_use": "fictional_demo",
+       "locator": {
+        "url": "https://harbor-and-pine.example/help/returns"
+       },
+       "fetched_at": "2026-12-01T17:00:00Z",
+       "note": "fictional demo merchant"
+      }
+     ]
+    },
+    "holiday_extension": {
+     "status": "not_stated",
+     "value": null,
+     "evidence": []
+    },
+    "membership_extension": {
+     "status": "not_stated",
+     "value": null,
+     "evidence": []
+    },
+    "non_returnable": {
+     "status": "stated",
+     "value": [
+      {
+       "label": "final sale",
+       "categories": [],
+       "exceptions": []
+      }
+     ],
+     "evidence": [
+      {
+       "source": "https://harbor-and-pine.example/help/returns",
+       "kind": "policy_snapshot",
+       "quote": "Items marked final sale cannot be returned.",
+       "version": "2026-01-10",
+       "text_range": [
+        279,
+        322
+       ],
+       "permitted_use": "fictional_demo",
+       "locator": {
+        "url": "https://harbor-and-pine.example/help/returns"
+       },
+       "fetched_at": "2026-12-01T17:00:00Z",
+       "note": "fictional demo merchant"
+      }
+     ]
+    },
+    "price_adjustment": {
+     "status": "not_stated",
+     "value": null,
+     "evidence": []
+    },
+    "refund_method": {
+     "status": "stated",
+     "value": {
+      "methods": [
+       "original_payment"
+      ],
+      "processing": {
+       "days": 10,
+       "day_type": "business",
+       "from_event": "return_received"
+      }
+     },
+     "evidence": [
+      {
+       "source": "https://harbor-and-pine.example/help/returns",
+       "kind": "policy_snapshot",
+       "quote": "Refunds go back to the original payment method within 10 business days of receiving the return.",
+       "version": "2026-01-10",
+       "text_range": [
+        323,
+        418
+       ],
+       "permitted_use": "fictional_demo",
+       "locator": {
+        "url": "https://harbor-and-pine.example/help/returns"
+       },
+       "fetched_at": "2026-12-01T17:00:00Z",
+       "note": "fictional demo merchant"
+      }
+     ]
+    },
+    "return_fees": {
+     "status": "stated",
+     "value": {
+      "mail_shipping": "free_online_orders",
+      "restocking": [
+       {
+        "category": "opened large appliances",
+        "percent": 15
+       }
+      ]
+     },
+     "evidence": [
+      {
+       "source": "https://harbor-and-pine.example/help/returns",
+       "kind": "policy_snapshot",
+       "quote": "Return shipping is free for online orders.",
+       "version": "2026-01-10",
+       "text_range": [
+        419,
+        461
+       ],
+       "permitted_use": "fictional_demo",
+       "locator": {
+        "url": "https://harbor-and-pine.example/help/returns"
+       },
+       "fetched_at": "2026-12-01T17:00:00Z",
+       "note": "fictional demo merchant"
+      },
+      {
+       "source": "https://harbor-and-pine.example/help/returns",
+       "kind": "policy_snapshot",
+       "quote": "A 15% restocking fee applies to opened large appliances.",
+       "version": "2026-01-10",
+       "text_range": [
+        462,
+        518
+       ],
+       "permitted_use": "fictional_demo",
+       "locator": {
+        "url": "https://harbor-and-pine.example/help/returns"
+       },
+       "fetched_at": "2026-12-01T17:00:00Z",
+       "note": "fictional demo merchant"
+      }
+     ]
+    }
+   },
+   "notes": ""
+  },
+  {
+   "merchant_id": "harbor-and-pine",
+   "merchant_name": "Harbor & Pine Home Goods",
+   "region": "US",
+   "channel_scope": [
+    "online",
+    "store"
+   ],
+   "version": "2026-11-15",
+   "effective_from": "2026-11-15",
+   "effective_to": null,
+   "effective_from_basis": "page_text",
+   "fetched_at": "2026-12-01T17:00:00Z",
+   "snapshot_digest": "sha256:92749b46f6ff0e688848be43a2c7f0df46e4523895a8360f2652f3a7ca47aa7d",
+   "snapshot_text": "Harbor & Pine Home Goods - Returns (fictional demo page)\nEffective November 15, 2026.\nMost items can be returned within 30 days of delivery. Start your return request online or in any store.\nThe return window begins the day after delivery; that day counts as day 1. Days are calendar days in the time zone of the shipping address.\nElectronics, including headphones and speakers, must be shipped back within 15 days of delivery.\nItems marked final sale, including clearance outerwear, cannot be returned.\nWe do not offer price adjustments after purchase.\nRefunds go back to the original payment method within 10 business days of receiving the return.\nReturn shipping is free for online orders. A 15% restocking fee applies to opened large appliances.\n",
+   "source_url": "https://harbor-and-pine.example/help/returns",
+   "reviewer": "demo-reviewer",
+   "review_status": "published",
+   "permitted_use": "fictional_demo",
+   "time_zone": "America/Los_Angeles",
+   "fields": {
+    "return_window": {
+     "status": "stated",
+     "value": {
+      "days": 30,
+      "start_event": "delivery",
+      "first_day_counts": false,
+      "day_type": "calendar",
+      "final_action": "request"
+     },
+     "evidence": [
+      {
+       "source": "https://harbor-and-pine.example/help/returns",
+       "kind": "policy_snapshot",
+       "quote": "Most items can be returned within 30 days of delivery.",
+       "version": "2026-11-15",
+       "text_range": [
+        86,
+        140
+       ],
+       "permitted_use": "fictional_demo",
+       "locator": {
+        "url": "https://harbor-and-pine.example/help/returns"
+       },
+       "fetched_at": "2026-12-01T17:00:00Z",
+       "note": "fictional demo merchant"
+      },
+      {
+       "source": "https://harbor-and-pine.example/help/returns",
+       "kind": "policy_snapshot",
+       "quote": "The return window begins the day after delivery; that day counts as day 1.",
+       "version": "2026-11-15",
+       "text_range": [
+        191,
+        265
+       ],
+       "permitted_use": "fictional_demo",
+       "locator": {
+        "url": "https://harbor-and-pine.example/help/returns"
+       },
+       "fetched_at": "2026-12-01T17:00:00Z",
+       "note": "fictional demo merchant"
+      },
+      {
+       "source": "https://harbor-and-pine.example/help/returns",
+       "kind": "policy_snapshot",
+       "quote": "Days are calendar days in the time zone of the shipping address.",
+       "version": "2026-11-15",
+       "text_range": [
+        266,
+        330
+       ],
+       "permitted_use": "fictional_demo",
+       "locator": {
+        "url": "https://harbor-and-pine.example/help/returns"
+       },
+       "fetched_at": "2026-12-01T17:00:00Z",
+       "note": "fictional demo merchant"
+      },
+      {
+       "source": "https://harbor-and-pine.example/help/returns",
+       "kind": "policy_snapshot",
+       "quote": "Start your return request online or in any store.",
+       "version": "2026-11-15",
+       "text_range": [
+        141,
+        190
+       ],
+       "permitted_use": "fictional_demo",
+       "locator": {
+        "url": "https://harbor-and-pine.example/help/returns"
+       },
+       "fetched_at": "2026-12-01T17:00:00Z",
+       "note": "fictional demo merchant"
+      }
+     ]
+    },
+    "category_exceptions": {
+     "status": "stated",
+     "value": [
+      {
+       "category": "electronics",
+       "examples": [
+        "headphones",
+        "speakers"
+       ],
+       "days": 15,
+       "start_event": "delivery",
+       "final_action": "ship",
+       "seller": "first_party",
+       "channel": "any"
+      }
+     ],
+     "evidence": [
+      {
+       "source": "https://harbor-and-pine.example/help/returns",
+       "kind": "policy_snapshot",
+       "quote": "Electronics, including headphones and speakers, must be shipped back within 15 days of delivery.",
+       "version": "2026-11-15",
+       "text_range": [
+        331,
+        427
+       ],
+       "permitted_use": "fictional_demo",
+       "locator": {
+        "url": "https://harbor-and-pine.example/help/returns"
+       },
+       "fetched_at": "2026-12-01T17:00:00Z",
+       "note": "fictional demo merchant"
+      }
+     ]
+    },
+    "holiday_extension": {
+     "status": "not_stated",
+     "value": null,
+     "evidence": []
+    },
+    "membership_extension": {
+     "status": "not_stated",
+     "value": null,
+     "evidence": []
+    },
+    "non_returnable": {
+     "status": "stated",
+     "value": [
+      {
+       "label": "final sale",
+       "categories": [
+        "clearance outerwear"
+       ],
+       "exceptions": []
+      }
+     ],
+     "evidence": [
+      {
+       "source": "https://harbor-and-pine.example/help/returns",
+       "kind": "policy_snapshot",
+       "quote": "Items marked final sale, including clearance outerwear, cannot be returned.",
+       "version": "2026-11-15",
+       "text_range": [
+        428,
+        503
+       ],
+       "permitted_use": "fictional_demo",
+       "locator": {
+        "url": "https://harbor-and-pine.example/help/returns"
+       },
+       "fetched_at": "2026-12-01T17:00:00Z",
+       "note": "fictional demo merchant"
+      }
+     ]
+    },
+    "price_adjustment": {
+     "status": "explicitly_not_offered",
+     "value": null,
+     "evidence": [
+      {
+       "source": "https://harbor-and-pine.example/help/returns",
+       "kind": "policy_snapshot",
+       "quote": "We do not offer price adjustments after purchase.",
+       "version": "2026-11-15",
+       "text_range": [
+        504,
+        553
+       ],
+       "permitted_use": "fictional_demo",
+       "locator": {
+        "url": "https://harbor-and-pine.example/help/returns"
+       },
+       "fetched_at": "2026-12-01T17:00:00Z",
+       "note": "fictional demo merchant"
+      }
+     ]
+    },
+    "refund_method": {
+     "status": "stated",
+     "value": {
+      "methods": [
+       "original_payment"
+      ],
+      "processing": {
+       "days": 10,
+       "day_type": "business",
+       "from_event": "return_received"
+      }
+     },
+     "evidence": [
+      {
+       "source": "https://harbor-and-pine.example/help/returns",
+       "kind": "policy_snapshot",
+       "quote": "Refunds go back to the original payment method within 10 business days of receiving the return.",
+       "version": "2026-11-15",
+       "text_range": [
+        554,
+        649
+       ],
+       "permitted_use": "fictional_demo",
+       "locator": {
+        "url": "https://harbor-and-pine.example/help/returns"
+       },
+       "fetched_at": "2026-12-01T17:00:00Z",
+       "note": "fictional demo merchant"
+      }
+     ]
+    },
+    "return_fees": {
+     "status": "stated",
+     "value": {
+      "mail_shipping": "free_online_orders",
+      "restocking": [
+       {
+        "category": "opened large appliances",
+        "percent": 15
+       }
+      ]
+     },
+     "evidence": [
+      {
+       "source": "https://harbor-and-pine.example/help/returns",
+       "kind": "policy_snapshot",
+       "quote": "Return shipping is free for online orders.",
+       "version": "2026-11-15",
+       "text_range": [
+        650,
+        692
+       ],
+       "permitted_use": "fictional_demo",
+       "locator": {
+        "url": "https://harbor-and-pine.example/help/returns"
+       },
+       "fetched_at": "2026-12-01T17:00:00Z",
+       "note": "fictional demo merchant"
+      },
+      {
+       "source": "https://harbor-and-pine.example/help/returns",
+       "kind": "policy_snapshot",
+       "quote": "A 15% restocking fee applies to opened large appliances.",
+       "version": "2026-11-15",
+       "text_range": [
+        693,
+        749
+       ],
+       "permitted_use": "fictional_demo",
+       "locator": {
+        "url": "https://harbor-and-pine.example/help/returns"
+       },
+       "fetched_at": "2026-12-01T17:00:00Z",
+       "note": "fictional demo merchant"
+      }
+     ]
+    }
+   },
+   "notes": ""
+  },
+  {
+   "merchant_id": "loop-market",
+   "merchant_name": "Loop Market",
+   "region": "US",
+   "channel_scope": [
+    "online:first_party"
+   ],
+   "version": "2026-09-01",
+   "effective_from": "2026-09-01",
+   "effective_to": null,
+   "effective_from_basis": "page_text",
+   "fetched_at": "2026-12-01T17:00:00Z",
+   "snapshot_digest": "sha256:f49c1f0baf5ffc0cde9e6ff9555361e8389404e75d129e246bd66491c8139cc4",
+   "snapshot_text": "Loop Market - Returns (fictional demo page)\nEffective September 1, 2026.\nItems sold by Loop Market: return within 30 days of delivery. Request a return in your order page.\nItems sold by independent sellers: returns follow the seller's own return terms shown on the order.\nRefunds are issued to the original payment method or as Loop credit, at your choice, within 5 business days.\nLoop Plus members get free return shipping on items sold by Loop Market.\n",
+   "source_url": "https://loop-market.example/help/returns",
+   "reviewer": "demo-reviewer",
+   "review_status": "published",
+   "permitted_use": "fictional_demo",
+   "time_zone": "America/Los_Angeles",
+   "fields": {
+    "return_window": {
+     "status": "stated",
+     "value": {
+      "days": 30,
+      "start_event": "delivery",
+      "first_day_counts": null,
+      "day_type": null,
+      "final_action": "request"
+     },
+     "evidence": [
+      {
+       "source": "https://loop-market.example/help/returns",
+       "kind": "policy_snapshot",
+       "quote": "Items sold by Loop Market: return within 30 days of delivery.",
+       "version": "2026-09-01",
+       "text_range": [
+        73,
+        134
+       ],
+       "permitted_use": "fictional_demo",
+       "locator": {
+        "url": "https://loop-market.example/help/returns"
+       },
+       "fetched_at": "2026-12-01T17:00:00Z",
+       "note": "fictional demo merchant"
+      },
+      {
+       "source": "https://loop-market.example/help/returns",
+       "kind": "policy_snapshot",
+       "quote": "Request a return in your order page.",
+       "version": "2026-09-01",
+       "text_range": [
+        135,
+        171
+       ],
+       "permitted_use": "fictional_demo",
+       "locator": {
+        "url": "https://loop-market.example/help/returns"
+       },
+       "fetched_at": "2026-12-01T17:00:00Z",
+       "note": "fictional demo merchant"
+      }
+     ]
+    },
+    "category_exceptions": {
+     "status": "not_stated",
+     "value": null,
+     "evidence": []
+    },
+    "holiday_extension": {
+     "status": "not_stated",
+     "value": null,
+     "evidence": []
+    },
+    "membership_extension": {
+     "status": "stated",
+     "value": [
+      {
+       "tier": "Loop Plus",
+       "benefit": "free return shipping",
+       "extra_days": 0,
+       "eligibility_from": null,
+       "stacks": null
+      }
+     ],
+     "evidence": [
+      {
+       "source": "https://loop-market.example/help/returns",
+       "kind": "policy_snapshot",
+       "quote": "Loop Plus members get free return shipping on items sold by Loop Market.",
+       "version": "2026-09-01",
+       "text_range": [
+        381,
+        453
+       ],
+       "permitted_use": "fictional_demo",
+       "locator": {
+        "url": "https://loop-market.example/help/returns"
+       },
+       "fetched_at": "2026-12-01T17:00:00Z",
+       "note": "fictional demo merchant"
+      }
+     ]
+    },
+    "non_returnable": {
+     "status": "not_stated",
+     "value": null,
+     "evidence": []
+    },
+    "price_adjustment": {
+     "status": "not_stated",
+     "value": null,
+     "evidence": []
+    },
+    "refund_method": {
+     "status": "stated",
+     "value": {
+      "methods": [
+       "original_payment",
+       "store_credit"
+      ],
+      "processing": {
+       "days": 5,
+       "day_type": "business"
+      }
+     },
+     "evidence": [
+      {
+       "source": "https://loop-market.example/help/returns",
+       "kind": "policy_snapshot",
+       "quote": "Refunds are issued to the original payment method or as Loop credit, at your choice, within 5 business days.",
+       "version": "2026-09-01",
+       "text_range": [
+        272,
+        380
+       ],
+       "permitted_use": "fictional_demo",
+       "locator": {
+        "url": "https://loop-market.example/help/returns"
+       },
+       "fetched_at": "2026-12-01T17:00:00Z",
+       "note": "fictional demo merchant"
+      }
+     ]
+    },
+    "return_fees": {
+     "status": "stated",
+     "value": {
+      "mail_shipping": "free_for_loop_plus_first_party"
+     },
+     "evidence": [
+      {
+       "source": "https://loop-market.example/help/returns",
+       "kind": "policy_snapshot",
+       "quote": "Loop Plus members get free return shipping on items sold by Loop Market.",
+       "version": "2026-09-01",
+       "text_range": [
+        381,
+        453
+       ],
+       "permitted_use": "fictional_demo",
+       "locator": {
+        "url": "https://loop-market.example/help/returns"
+       },
+       "fetched_at": "2026-12-01T17:00:00Z",
+       "note": "fictional demo merchant"
+      }
+     ]
+    }
+   },
+   "notes": ""
+  },
+  {
+   "merchant_id": "loop-market",
+   "merchant_name": "Loop Market",
+   "region": "US",
+   "channel_scope": [
+    "online:third_party"
+   ],
+   "version": "2026-09-01",
+   "effective_from": "2026-09-01",
+   "effective_to": null,
+   "effective_from_basis": "page_text",
+   "fetched_at": "2026-12-01T17:00:00Z",
+   "snapshot_digest": "sha256:f49c1f0baf5ffc0cde9e6ff9555361e8389404e75d129e246bd66491c8139cc4",
+   "snapshot_text": "Loop Market - Returns (fictional demo page)\nEffective September 1, 2026.\nItems sold by Loop Market: return within 30 days of delivery. Request a return in your order page.\nItems sold by independent sellers: returns follow the seller's own return terms shown on the order.\nRefunds are issued to the original payment method or as Loop credit, at your choice, within 5 business days.\nLoop Plus members get free return shipping on items sold by Loop Market.\n",
+   "source_url": "https://loop-market.example/help/returns",
+   "reviewer": "demo-reviewer",
+   "review_status": "published",
+   "permitted_use": "fictional_demo",
+   "time_zone": "America/Los_Angeles",
+   "fields": {
+    "return_window": {
+     "status": "not_stated",
+     "value": null,
+     "evidence": [
+      {
+       "source": "https://loop-market.example/help/returns",
+       "kind": "policy_snapshot",
+       "quote": "Items sold by independent sellers: returns follow the seller's own return terms shown on the order.",
+       "version": "2026-09-01",
+       "text_range": [
+        172,
+        271
+       ],
+       "permitted_use": "fictional_demo",
+       "locator": {
+        "url": "https://loop-market.example/help/returns"
+       },
+       "fetched_at": "2026-12-01T17:00:00Z",
+       "note": "fictional demo merchant"
+      }
+     ],
+     "note": "Window and start event are set by each seller; ask for the order-specific return note."
+    },
+    "category_exceptions": {
+     "status": "not_stated",
+     "value": null,
+     "evidence": []
+    },
+    "holiday_extension": {
+     "status": "not_stated",
+     "value": null,
+     "evidence": []
+    },
+    "membership_extension": {
+     "status": "not_stated",
+     "value": null,
+     "evidence": []
+    },
+    "non_returnable": {
+     "status": "not_stated",
+     "value": null,
+     "evidence": []
+    },
+    "price_adjustment": {
+     "status": "not_stated",
+     "value": null,
+     "evidence": []
+    },
+    "refund_method": {
+     "status": "stated",
+     "value": {
+      "methods": [
+       "original_payment",
+       "store_credit"
+      ],
+      "processing": {
+       "days": 5,
+       "day_type": "business"
+      }
+     },
+     "evidence": [
+      {
+       "source": "https://loop-market.example/help/returns",
+       "kind": "policy_snapshot",
+       "quote": "Refunds are issued to the original payment method or as Loop credit, at your choice, within 5 business days.",
+       "version": "2026-09-01",
+       "text_range": [
+        272,
+        380
+       ],
+       "permitted_use": "fictional_demo",
+       "locator": {
+        "url": "https://loop-market.example/help/returns"
+       },
+       "fetched_at": "2026-12-01T17:00:00Z",
+       "note": "fictional demo merchant"
+      }
+     ]
+    },
+    "return_fees": {
+     "status": "not_stated",
+     "value": null,
+     "evidence": []
+    }
+   },
+   "notes": "Third-party listings: the seller's order-specific terms govern."
+  },
+  {
+   "merchant_id": "cobalt-outfitters",
+   "merchant_name": "Cobalt Outfitters",
+   "region": "US",
+   "channel_scope": [
+    "online",
+    "store"
+   ],
+   "version": "2026-10-01",
+   "effective_from": "2026-10-01",
+   "effective_to": null,
+   "effective_from_basis": "page_text",
+   "fetched_at": "2026-12-01T17:00:00Z",
+   "snapshot_digest": "sha256:159a9c6ccada85a2bcd428e9ce07248bc90997ab738f851ed4261d86b81fbfef",
+   "snapshot_text": "Cobalt Outfitters - Return Policy (fictional demo page)\nEffective October 1, 2026.\nUnworn items can be returned within 45 days of purchase, in store or by mail.\nHoliday returns: items purchased from November 1 to December 24 can be returned until January 31.\nCobalt Club members get 30 extra days on every return.\nCustom-embroidered items cannot be returned.\nWithin 14 days of purchase we will refund the difference if we lower our own price on the same item. One adjustment per item; bring your receipt.\nRefunds go to the original payment method. Mail returns cost $6.95, deducted from the refund; store returns are free.\n",
+   "source_url": "https://cobalt-outfitters.example/returns",
+   "reviewer": "demo-reviewer",
+   "review_status": "published",
+   "permitted_use": "fictional_demo",
+   "time_zone": "America/Los_Angeles",
+   "fields": {
+    "return_window": {
+     "status": "stated",
+     "value": {
+      "days": 45,
+      "start_event": "purchase",
+      "first_day_counts": null,
+      "day_type": null,
+      "final_action": "request"
+     },
+     "evidence": [
+      {
+       "source": "https://cobalt-outfitters.example/returns",
+       "kind": "policy_snapshot",
+       "quote": "Unworn items can be returned within 45 days of purchase, in store or by mail.",
+       "version": "2026-10-01",
+       "text_range": [
+        83,
+        160
+       ],
+       "permitted_use": "fictional_demo",
+       "locator": {
+        "url": "https://cobalt-outfitters.example/returns"
+       },
+       "fetched_at": "2026-12-01T17:00:00Z",
+       "note": "fictional demo merchant"
+      }
+     ]
+    },
+    "category_exceptions": {
+     "status": "not_stated",
+     "value": null,
+     "evidence": []
+    },
+    "holiday_extension": {
+     "status": "stated",
+     "value": {
+      "purchase_from": "11-01",
+      "purchase_to": "12-24",
+      "fixed_deadline": "01-31",
+      "combine": "not_stated"
+     },
+     "evidence": [
+      {
+       "source": "https://cobalt-outfitters.example/returns",
+       "kind": "policy_snapshot",
+       "quote": "Holiday returns: items purchased from November 1 to December 24 can be returned until January 31.",
+       "version": "2026-10-01",
+       "text_range": [
+        161,
+        258
+       ],
+       "permitted_use": "fictional_demo",
+       "locator": {
+        "url": "https://cobalt-outfitters.example/returns"
+       },
+       "fetched_at": "2026-12-01T17:00:00Z",
+       "note": "fictional demo merchant"
+      }
+     ]
+    },
+    "membership_extension": {
+     "status": "stated",
+     "value": [
+      {
+       "tier": "Cobalt Club",
+       "extra_days": 30,
+       "eligibility_from": null,
+       "stacks": null
+      }
+     ],
+     "evidence": [
+      {
+       "source": "https://cobalt-outfitters.example/returns",
+       "kind": "policy_snapshot",
+       "quote": "Cobalt Club members get 30 extra days on every return.",
+       "version": "2026-10-01",
+       "text_range": [
+        259,
+        313
+       ],
+       "permitted_use": "fictional_demo",
+       "locator": {
+        "url": "https://cobalt-outfitters.example/returns"
+       },
+       "fetched_at": "2026-12-01T17:00:00Z",
+       "note": "fictional demo merchant"
+      }
+     ]
+    },
+    "non_returnable": {
+     "status": "stated",
+     "value": [
+      {
+       "label": "custom-embroidered",
+       "categories": [
+        "custom"
+       ],
+       "exceptions": []
+      }
+     ],
+     "evidence": [
+      {
+       "source": "https://cobalt-outfitters.example/returns",
+       "kind": "policy_snapshot",
+       "quote": "Custom-embroidered items cannot be returned.",
+       "version": "2026-10-01",
+       "text_range": [
+        314,
+        358
+       ],
+       "permitted_use": "fictional_demo",
+       "locator": {
+        "url": "https://cobalt-outfitters.example/returns"
+       },
+       "fetched_at": "2026-12-01T17:00:00Z",
+       "note": "fictional demo merchant"
+      }
+     ]
+    },
+    "price_adjustment": {
+     "status": "stated",
+     "value": {
+      "window_days": 14,
+      "compared_against": "own_price_same_item",
+      "proof": "receipt",
+      "max_claims": 1
+     },
+     "evidence": [
+      {
+       "source": "https://cobalt-outfitters.example/returns",
+       "kind": "policy_snapshot",
+       "quote": "Within 14 days of purchase we will refund the difference if we lower our own price on the same item.",
+       "version": "2026-10-01",
+       "text_range": [
+        359,
+        459
+       ],
+       "permitted_use": "fictional_demo",
+       "locator": {
+        "url": "https://cobalt-outfitters.example/returns"
+       },
+       "fetched_at": "2026-12-01T17:00:00Z",
+       "note": "fictional demo merchant"
+      },
+      {
+       "source": "https://cobalt-outfitters.example/returns",
+       "kind": "policy_snapshot",
+       "quote": "One adjustment per item; bring your receipt.",
+       "version": "2026-10-01",
+       "text_range": [
+        460,
+        504
+       ],
+       "permitted_use": "fictional_demo",
+       "locator": {
+        "url": "https://cobalt-outfitters.example/returns"
+       },
+       "fetched_at": "2026-12-01T17:00:00Z",
+       "note": "fictional demo merchant"
+      }
+     ]
+    },
+    "refund_method": {
+     "status": "stated",
+     "value": {
+      "methods": [
+       "original_payment"
+      ],
+      "processing": null
+     },
+     "evidence": [
+      {
+       "source": "https://cobalt-outfitters.example/returns",
+       "kind": "policy_snapshot",
+       "quote": "Refunds go to the original payment method.",
+       "version": "2026-10-01",
+       "text_range": [
+        505,
+        547
+       ],
+       "permitted_use": "fictional_demo",
+       "locator": {
+        "url": "https://cobalt-outfitters.example/returns"
+       },
+       "fetched_at": "2026-12-01T17:00:00Z",
+       "note": "fictional demo merchant"
+      }
+     ]
+    },
+    "return_fees": {
+     "status": "stated",
+     "value": {
+      "mail_fee": {
+       "minor": 695,
+       "currency": "USD"
+      },
+      "store": "free"
+     },
+     "evidence": [
+      {
+       "source": "https://cobalt-outfitters.example/returns",
+       "kind": "policy_snapshot",
+       "quote": "Mail returns cost $6.95, deducted from the refund; store returns are free.",
+       "version": "2026-10-01",
+       "text_range": [
+        548,
+        622
+       ],
+       "permitted_use": "fictional_demo",
+       "locator": {
+        "url": "https://cobalt-outfitters.example/returns"
+       },
+       "fetched_at": "2026-12-01T17:00:00Z",
+       "note": "fictional demo merchant"
+      }
+     ]
+    }
+   },
+   "notes": ""
+  }
+ ]
+}

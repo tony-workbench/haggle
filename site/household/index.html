@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Household · Haggle</title>
+<link rel="stylesheet" href="/assets/app.css">
+</head>
+<body>
+<main id="main">
+  <h1>Household</h1>
+  <p class="lead">Share chosen results, reminders and to-dos with the people you live with. Nothing is shared by default: you mark one
+    result, or a whole product area, as shared. Owners invite and remove people; members can share and add to-dos; viewers can only read.
+    Someone who leaves or is removed loses access at once.</p>
+  <p class="notice info">Household sharing is the planned Family plan (USD 4.99 per month). This build takes no payment and holds no card.</p>
+  <div id="need" aria-live="polite"></div>
+  <section aria-labelledby="mine-h">
+    <h2 id="mine-h">Your households</h2>
+    <div id="mine"><p class="muted">Loading…</p></div>
+    <div class="grid two">
+      <form id="create" class="panel">
+        <h3>Start a household</h3>
+        <label for="hh-name">Name</label>
+        <input id="hh-name" name="name" type="text" placeholder="for example: Home">
+        <div class="row" style="margin-top:10px"><button type="submit">Start a household</button></div>
+      </form>
+      <form id="join" class="panel">
+        <h3>Join with an invite code</h3>
+        <label for="hh-code">Invite code</label>
+        <input id="hh-code" name="code" type="text" autocomplete="off">
+        <div class="row" style="margin-top:10px"><button type="submit">Join</button></div>
+      </form>
+    </div>
+  </section>
+  <section aria-labelledby="detail-h">
+    <h2 id="detail-h" class="sr-only">Household details</h2>
+    <div id="detail" aria-live="polite"></div>
+  </section>
+</main>
+<script src="/assets/app.js"></script>
+<script src="/household/household.js"></script>
+</body>
+</html>

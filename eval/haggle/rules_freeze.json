@@ -1,0 +1,8 @@
+{
+ "note": "Rule set hash per RULE_VERSION, recorded before scoring. Append-only: changing decisionkit/haggle/engine.py or transactions.py needs a new RULE_VERSION. Checked by eval/haggle/check.py and tests/test_haggle_regression.py.",
+ "versions": {
+  "haggle-rules-2026.12.1": "sha256:e926ade5795e1a1f3f5fcdc8fdbee63901a0485c85ca3433e41db750db11195a",
+  "haggle-rules-2026.12.2": "sha256:cebcd5af8b99b6826dddad05d1d29fdb5df5428eb04764484cf9a08d973f77ef",
+  "haggle-rules-2026.12.3": "sha256:6c685ebec3da882a67e240ca4c4e650fedf0cf764114810e237130a5d3238d3d"
+ }
+}

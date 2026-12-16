@@ -1,0 +1,13 @@
+{
+  "accepted_by_user": true,
+  "fields": {
+    "channel": "online",
+    "merchant_id": "loop-market",
+    "order_date": "2026-11-27"
+  },
+  "fields_digest": "sha256:e67facefccd4747de5aa8bd42a073817fe9fba469287dbad73d33ca1adb63f87",
+  "format": "decisionkit-handoff/1",
+  "from_product": "haggle",
+  "purchase_title": "Coffee machine with a 2-year service plan",
+  "to_product": "policybook"
+}

@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Haggle</title>
+<link rel="stylesheet" href="/assets/app.css">
+<style>
+  textarea { width: 100%; min-height: 170px; font: 14px ui-monospace, Menlo, Consolas, monospace; }
+  label { display: block; margin: 6px 0 2px; font-weight: 600; font-size: 14px; }
+  input, select { font: inherit; width: 100%; box-sizing: border-box; padding: 6px; }
+  .row2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+  .btnrow { display: flex; flex-wrap: wrap; gap: 8px; margin: 8px 0; }
+  .lines { width: 100%; border-collapse: collapse; font-size: 14px; }
+  .lines th, .lines td { border-bottom: 1px solid var(--line); padding: 4px 6px; text-align: left; vertical-align: top; }
+  .lines td.num { text-align: right; white-space: nowrap; }
+  .lines tr.total td { font-weight: 700; border-top: 2px solid var(--ink); }
+  .reasons li { margin: 3px 0; }
+  .tag { display: inline-block; font-size: 12px; padding: 1px 6px; border-radius: 6px; border: 1px solid var(--line); margin-left: 4px; }
+  .sandbox { border: 2px dashed var(--warn); border-radius: 8px; padding: 10px; margin-top: 10px; }
+  .sandbox h3 { margin-top: 0; }
+  .counter { font-size: 18px; font-weight: 700; }
+  dialog { max-width: 420px; border: 1px solid var(--line); border-radius: 10px; }
+  dialog::backdrop { background: rgba(0,0,0,.35); }
+  .quote-src { white-space: pre-wrap; font-family: Georgia, serif; font-size: 14px; background: #fff; border: 1px solid var(--line); padding: 8px; }
+  .changes li { margin: 2px 0; }
+  .evaltable { width: 100%; border-collapse: collapse; font-size: 14px; }
+  .evaltable td, .evaltable th { border-bottom: 1px solid var(--line); padding: 4px 6px; text-align: left; }
+</style>
+</head>
+<body>
+<main id="main">
+  <section class="hero">
+    <div class="say">
+      <h1>Is this quote really within your budget?</h1>
+      <p class="lead">Haggle adds up every fee before you pay.</p>
+      <div class="btnrow"><button type="button" id="s1">See a $33 quote meet a $30 budget</button></div>
+      <details class="more"><summary>More examples</summary>
+        <div class="btnrow" role="group" aria-label="Samples">
+          <button type="button" id="s2" class="secondary">The seller offers $29, all in</button>
+          <button type="button" id="s3" class="secondary">The renewal is removed</button>
+          <button type="button" id="s4" class="secondary">Compare three sellers</button>
+        </div>
+      </details>
+    </div>
+    <div class="peek" role="img" aria-label="A $24 item, a $6 fee and $3 shipping add up to $33: over a $30 budget by $3">
+      <div class="stack"><span style="flex-grow: 24">$24 item</span><span style="flex-grow: 6">$6 fee</span><span class="past" style="flex-grow: 3">$3</span></div>
+      <div class="cap"><i></i><b>$30 budget</b></div>
+      <p class="verdict bad">Over by $3</p>
+    </div>
+  </section>
+
+  <form id="haggle-form" novalidate>
+  <div class="deal">
+  <div class="ask">
+    <section class="panel" aria-labelledby="need-h">
+      <h2 id="need-h">What you need</h2>
+      <label for="title">What you are buying</label>
+      <input id="title" name="title" required>
+      <div class="row2">
+        <div><label for="budget">Total budget (all-in)</label><input id="budget" name="budget" inputmode="decimal" placeholder="$30.00" required></div>
+        <div><label for="currency">Currency</label><select id="currency" name="currency"><option>USD</option><option>CAD</option><option>EUR</option></select></div>
+      </div>
+      <details class="more"><summary>More conditions</summary>
+      <div class="row2">
+        <div><label for="quantity">Quantity</label><input id="quantity" name="quantity" type="number" min="1" value="1"></div>
+        <div><label for="max_rounds">Negotiation rounds</label><input id="max_rounds" name="max_rounds" type="number" min="0" value="2"></div>
+      </div>
+      <label for="must_version">Must have: product version</label>
+      <input id="must_version" name="must_version" placeholder="e.g. CM-4410 rev B">
+      <label for="must_condition">Must have: condition (comma separated)</label>
+      <input id="must_condition" name="must_condition" placeholder="used-good, refurbished">
+      <label for="pref_color">Nice to have (negotiable): color</label>
+      <input id="pref_color" name="pref_color" placeholder="black">
+      <label for="renewal">Is an automatic renewal acceptable?</label>
+      <select id="renewal" name="renewal"><option value="no">No</option><option value="yes">Yes</option></select>
+      <label for="acceptance">How you will check it works</label>
+      <select id="acceptance" name="acceptance">
+        <option value="inspection_on_delivery">Inspect on delivery</option>
+        <option value="delivery_sample">Delivery sample first</option>
+        <option value="trial_call">Trial call first</option>
+        <option value="none">No way to check</option>
+      </select>
+      <label for="mode">Scope of authority</label>
+      <select id="mode" name="mode">
+        <option value="advice_only">Advice only (default)</option>
+        <option value="sandbox_submit">Sandbox submit (no real money)</option>
+      </select>
+      </details>
+      <input type="hidden" name="po_id" id="po_id">
+    </section>
+
+    <section class="panel" aria-labelledby="quote-h">
+      <h2 id="quote-h">What the seller wrote</h2>
+      <label for="seller_name">Seller</label>
+      <input id="seller_name" name="seller_name" placeholder="Seller name">
+      <label for="quote_text">Quote text (as the seller wrote it)</label>
+      <textarea id="quote_text" name="quote_text" placeholder="List price: $24.00&#10;Required service fee: $6.00&#10;Shipping: $3.00"></textarea>
+      <details class="more"><summary>Quote details</summary>
+      <label for="seller_id">Seller id</label>
+      <input id="seller_id" name="seller_id" placeholder="seller-...">
+      <label for="product_version">Item version in quote</label>
+      <input id="product_version" name="product_version">
+      <label for="valid_until">Valid until</label>
+      <input id="valid_until" name="valid_until" placeholder="2026-12-20">
+      <div class="row2">
+        <div><label for="thread_id">Quote thread</label><input id="thread_id" name="thread_id" placeholder="Q-1001"></div>
+        <div><label for="version">Quote version</label><input id="version" name="version" type="number" min="1" value="1"></div>
+      </div>
+      </details>
+      <div class="btnrow"><button type="submit" id="go">Check this quote</button></div>
+      <div id="history"></div>
+    </section>
+
+  </div>
+    <section class="panel terms" aria-labelledby="terms-h" aria-live="polite">
+      <h2 id="terms-h">The answer</h2>
+      <div id="out"><p class="muted">The all-in price and the answer appear here.</p></div>
+    </section>
+  </div>
+  </form>
+
+
+  <details class="panel proof">
+    <summary id="eval-h">How well it works</summary>
+    <div id="evalbox"><p class="muted">Loading the evaluation numbers...</p></div>
+  </details>
+  <details class="panel limits">
+    <summary>What it does and does not do</summary>
+    <p><strong>Advice only by default.</strong> Only you can change your budget, by confirming it again;
+    nothing a seller writes changes it. Price lines are proposed by a <span class="sim">simulated model</span> and checked by the program
+    against the quote text. Approvals and submissions are <strong>Sandbox, no real money</strong>: no real money path exists in this build.</p>
+  </details>
+
+  <dialog id="budget-dialog" aria-labelledby="bd-h">
+    <form method="dialog">
+      <h2 id="bd-h">Change your budget?</h2>
+      <p id="bd-text"></p>
+      <p class="small muted">Only you can change the budget. A seller's message or a quote can never do it.</p>
+      <div class="btnrow">
+        <button value="confirm" id="bd-yes">Yes, change my budget</button>
+        <button value="cancel" class="secondary">Keep the old budget</button>
+      </div>
+    </form>
+  </dialog>
+</main>
+<script src="/assets/app.js"></script>
+<script src="/haggle/haggle.js"></script>
+</body>
+</html>

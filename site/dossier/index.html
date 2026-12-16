@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Your purchases and links · Haggle</title>
+<link rel="stylesheet" href="/assets/app.css">
+</head>
+<body>
+<main id="main">
+  <h1>Your purchases and links</h1>
+  <p class="lead">One purchase keeps one record: the quote, the contract, the store policy, the order and the item. A product passes
+    information to the next one only after you say yes, only the fields listed below pass, and unlinking never changes the original records.</p>
+  <section aria-labelledby="pending-h">
+    <h2 id="pending-h">Waiting for your decision</h2>
+    <div id="pending" aria-live="polite"><p class="muted">Loading…</p></div>
+  </section>
+  <section aria-labelledby="carry-h">
+    <h2 id="carry-h">Bring a hand-off from another tool</h2>
+    <p>Each tool is its own program. When you say yes to a link, the tool that sends it gives you a hand-off file to download;
+      open it here in the tool that receives it, check the fields and say yes again. Nothing passes without both yeses.</p>
+    <form id="carry" class="panel">
+      <label for="handoff-file">Hand-off file (.json)</label>
+      <input id="handoff-file" name="handoff-file" type="file" accept=".json,application/json">
+      <div class="row" style="margin-top:10px"><button type="submit">Read the hand-off</button></div>
+      <div id="carry-out" aria-live="polite"></div>
+    </form>
+  </section>
+  <section aria-labelledby="list-h">
+    <h2 id="list-h">Purchases</h2>
+    <form id="new" class="row panel">
+      <label for="title" class="hidden">Purchase name</label>
+      <input id="title" name="title" placeholder="Name a purchase, for example: coffee machine" required>
+      <button type="submit">Start a purchase record</button>
+    </form>
+    <div id="list"></div>
+    <div id="detail" aria-live="polite"></div>
+  </section>
+</main>
+<script src="/assets/app.js"></script>
+<script src="/dossier/dossier.js"></script>
+</body>
+</html>

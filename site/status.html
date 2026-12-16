@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Service status · Haggle</title>
+<link rel="stylesheet" href="/assets/app.css">
+</head>
+<body>
+<main id="main">
+  <h1>Service status</h1>
+  <p class="lead">What is running, what is switched off and why, and which parts of this build are simulated.</p>
+  <div id="out" aria-live="polite"><p class="muted">Loading…</p></div>
+</main>
+<script src="/assets/app.js"></script>
+<script>
+(function () {
+  const { el, fill, api, badge, header, footer, showError } = DK;
+  header("");
+  footer();
+  const out = document.getElementById("out");
+  api("GET", "/status").then((s) => {
+    const off = s.switches.filter((w) => w.state !== "on");
+    fill(out,
+      el("div", { class: "notice " + (off.length ? "warn" : "ok") }, off.length ? off.length + " part(s) switched off or paused (listed below)" : "Everything is running"),
+      s.samples_only ? el("div", { class: "notice warn", role: "status" }, "Samples only: uploads and pasted text are refused for now. The built-in samples still work.") : null,
+      el("h2", {}, "Versions"),
+      el("table", {}, el("thead", {}, el("tr", {}, el("th", { scope: "col" }, "Part"), el("th", { scope: "col" }, "Version"))),
+        el("tbody", {}, el("tr", {}, el("td", {}, "App"), el("td", {}, s.app_version)),
+          Object.entries(s.rule_versions).map(([k, v]) => el("tr", {}, el("td", {}, k), el("td", {}, v))))),
+      el("h2", {}, "Switched off or paused"),
+      off.length ? el("ul", { class: "plain" }, off.map((w) => el("li", {}, badge(w.state === "paused" ? "paused" : "stopped", w.state), " ",
+        el("strong", {}, w.target), " since " + w.since + ": " + w.reason))) : el("p", { class: "muted" }, "Nothing."),
+      el("h2", {}, "Data sources"),
+      s.sources.length ? el("ul", { class: "plain" }, s.sources.map((x) => el("li", {}, el("strong", {}, x.source), " · " + x.state +
+        (x.version ? " · version " + x.version : "") + (x.snapshot_at ? " · snapshot " + x.snapshot_at : "")))) :
+        el("p", { class: "muted" }, "No data source has been used yet on this server."),
+      el("h2", {}, "Simulated in this build"),
+      el("ul", {}, s.simulated.map((x) => el("li", {}, x))));
+  }).catch((e) => showError(out, e));
+})();
+</script>
+</body>
+</html>

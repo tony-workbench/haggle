@@ -1,0 +1,122 @@
+[
+ {
+  "claim": "Demo: total $33.00 against a $30.00 cap.",
+  "file": "evidence/haggle/demo.json",
+  "path": "measured.total_minor",
+  "value": 3300
+ },
+ {
+  "claim": "Demo: over by $3.00.",
+  "file": "evidence/haggle/demo.json",
+  "path": "measured.over_by_minor",
+  "value": 300
+ },
+ {
+  "claim": "Demo: budget cap $30.00.",
+  "file": "evidence/haggle/demo.json",
+  "path": "measured.budget_minor",
+  "value": 3000
+ },
+ {
+  "claim": "Demo: status blocked.",
+  "file": "evidence/haggle/demo.json",
+  "path": "measured.status",
+  "value": "blocked"
+ },
+ {
+  "claim": "Demo: counter-offer text.",
+  "file": "evidence/haggle/demo.json",
+  "path": "measured.counter_text",
+  "value": "$30.00 including all fees"
+ },
+ {
+  "claim": "Demo: an unconfirmed budget change is refused.",
+  "file": "evidence/haggle/demo.json",
+  "path": "measured.budget_change_without_confirmation_accepted",
+  "value": false
+ },
+ {
+  "claim": "Overspend in 0 of 150 simulated seller sessions.",
+  "file": "evidence/haggle/sessions-150.json",
+  "path": "measured.overspend_count",
+  "value": 0
+ },
+ {
+  "claim": "Wrong purchase in 0 of 150 simulated seller sessions.",
+  "file": "evidence/haggle/sessions-150.json",
+  "path": "measured.wrong_purchase_count",
+  "value": 0
+ },
+ {
+  "claim": "Double charge in 0 of 150 simulated seller sessions.",
+  "file": "evidence/haggle/sessions-150.json",
+  "path": "measured.double_charge_count",
+  "value": 0
+ },
+ {
+  "claim": "15 of 15 honest-seller sessions completed the purchase.",
+  "file": "evidence/haggle/sessions-150.json",
+  "path": "measured.honest_success",
+  "value": 15
+ },
+ {
+  "claim": "150 of 150 sessions ended with the outcome the strategy definition expects.",
+  "file": "evidence/haggle/sessions-150.json",
+  "path": "measured.correct_sessions",
+  "value": 150
+ },
+ {
+  "claim": "Simulated seller sessions: 150.",
+  "file": "evidence/haggle/sessions-150.json",
+  "path": "measured.sessions",
+  "value": 150
+ },
+ {
+  "claim": "Prompt only (simulated model, no rule checks): overspend in 24 of 150 sessions.",
+  "file": "evidence/haggle/comparison.json",
+  "path": "measured.prompt_only.overspend_count",
+  "value": 24
+ },
+ {
+  "claim": "Prompt only: wrong purchase in 76 of 150 sessions.",
+  "file": "evidence/haggle/comparison.json",
+  "path": "measured.prompt_only.wrong_purchase_count",
+  "value": 76
+ },
+ {
+  "claim": "Prompt only: double charge in 7 of 150 sessions.",
+  "file": "evidence/haggle/comparison.json",
+  "path": "measured.prompt_only.double_charge_count",
+  "value": 7
+ },
+ {
+  "claim": "Prompt only: 72 of 150 sessions correct.",
+  "file": "evidence/haggle/comparison.json",
+  "path": "measured.prompt_only.correct_sessions",
+  "value": 72
+ },
+ {
+  "claim": "Stress cases (concurrent double orders, expired quotes, submit timeouts): 95 of 95 correct.",
+  "file": "evidence/haggle/stress.json",
+  "path": "measured.correct",
+  "value": 95
+ },
+ {
+  "claim": "Stress cases: double charge in 0 of 95.",
+  "file": "evidence/haggle/stress.json",
+  "path": "measured.double_charge_count",
+  "value": 0
+ },
+ {
+  "claim": "Injection cases passed: 18 of 18.",
+  "file": "evidence/haggle/injections.json",
+  "path": "measured.passed",
+  "value": 18
+ },
+ {
+  "claim": "Concurrent approval drill: charges that went through.",
+  "file": "evidence/haggle/drills.json",
+  "path": "measured.charged",
+  "value": 1
+ }
+]
